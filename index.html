@@ -3,649 +3,500 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Al Kalim Altayyeb Academy | Online Quran and Arabic classes</title>
-<meta name="description" content="Live private online classes in Quran, Tajweed, memorization, Arabic and Islamic Studies for children and adults who don't speak Arabic. Explained in English. Book a free trial class.">
-<link rel="canonical" href="https://mrsohib.github.io/alkalim-academy/">
+<title>Al Kalim Altayyeb Academy</title>
+<meta name="description" content="Live one-to-one online classes in Quran, Tajweed, Arabic and Islamic Studies for non-Arabic speakers — kids and adults.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Al Kalim Altayyeb Academy | Online Quran and Arabic classes">
-<meta property="og:description" content="Live private Quran, Tajweed, Arabic and Islamic Studies classes for children and adults, explained in English. Book a free trial class.">
+<meta property="og:title" content="Al Kalim Altayyeb Academy — Online Quran &amp; Arabic">
+<meta property="og:description" content="Live one-to-one Quran, Tajweed, Arabic and Islamic Studies classes for kids and adults. Book a free trial class.">
 <meta property="og:image" content="https://mrsohib.github.io/alkalim-academy/og.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:url" content="https://mrsohib.github.io/alkalim-academy/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#263C4A">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to know any Arabic before starting?", "acceptedAnswer": {"@type": "Answer", "text": "No. Many of our students start from zero. Your teacher begins with the letters and explains everything in English."}}, {"@type": "Question", "name": "How does the free trial class work?", "acceptedAnswer": {"@type": "Answer", "text": "Message us on WhatsApp or send the form. We agree on a time, connect you with a teacher and check your level. There is no commitment to continue."}}, {"@type": "Question", "name": "What do I need for online classes?", "acceptedAnswer": {"@type": "Answer", "text": "A laptop, tablet or phone with a stable internet connection, and a headset if possible. We share the class link with you before the lesson."}}, {"@type": "Question", "name": "How long is each class?", "acceptedAnswer": {"@type": "Answer", "text": "Classes are 30, 45 or 60 minutes depending on your plan. Children usually start with 30 minute classes."}}, {"@type": "Question", "name": "Can I choose my class times?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Classes are scheduled in your own time zone, around school, work and family."}}, {"@type": "Question", "name": "Do you offer a family discount?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Families with more than one student get 15 to 20% off. Each student keeps their own classes and plan."}}, {"@type": "Question", "name": "Do students receive certificates?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Students receive a completion certificate when they finish a program level."}}, {"@type": "Question", "name": "Who teaches the Tajweed and Ijazah tracks?", "acceptedAnswer": {"@type": "Answer", "text": "The Quran Excellence program, including the Ijazah track, is taught by teachers who hold Ijazah."}}]}</script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
-/* Visual system: landing-page-design skill (elayadesign/ai-design-skills).
-   Brand: logo navy #263C4A + cream #FDF6F0, teal accent. Manrope (EN) / Cairo (AR).
-   Spacing tokens, Tailwind radius and type steps only. Flat backgrounds; the only gradient is the hero heading text. */
-:root{
- --navy:#263C4A;--navy-2:#1D303C;--cream:#FDF6F0;--paper:#F5EBE0;--sand:#E9DCCD;--teal:#2C7873;--teal-soft:#E2EFEC;--ink:#1F2F3A;--muted:#566773;--line:rgba(38,60,74,.14);--wa:#1E9E4A;
- --s1:2px;--s2:4px;--s3:8px;--s4:12px;--s5:16px;--s6:24px;--s7:32px;--s8:40px;--s9:48px;--s10:64px;--s11:80px;--s12:96px;
- --r1:4px;--r2:8px;--r3:12px;--r4:16px;--r5:24px;--rf:9999px;
- --ease:cubic-bezier(.22,1,.36,1);
- color-scheme:light;
-}
+/* VOICE: calm, respectful, warm — a teacher's welcome, not a sales pitch.
+   IDEA: the page behaves like an illuminated mushaf page — cream paper, navy ink, geometric borders.
+   PICTURE: a navy mihrab arch filled with an 8-point star lattice, the academy emblem at its heart, a live-class card resting on it.
+   COLOUR and TYPE: logo navy #263C4A + cream #FDF6F0, quiet teal accent; Plus Jakarta Sans for English, Cairo for Arabic.
+   LAYOUT: full-width cream and navy bands alternating, one column of content up to 1200px, cards that stack on phones. */
+:root{--navy:#263C4A;--navy2:#1B2D38;--cream:#FDF6F0;--paper:#F6ECE2;--teal:#2C7873;--ink:#1F2F3A;--muted:#5A6B76;--line:rgba(38,60,74,.14);--wa:#1E9E4A;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:var(--s11)}
-body{margin:0;background:var(--cream) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='none' stroke='%23263C4A' stroke-opacity='.04' stroke-width='1.1'%3E%3Crect x='30' y='30' width='36' height='36'/%3E%3Crect x='30' y='30' width='36' height='36' transform='rotate%2845 48 48%29'/%3E%3Ccircle cx='48' cy='48' r='8'/%3E%3Crect x='-18' y='-18' width='36' height='36'/%3E%3Crect x='-18' y='-18' width='36' height='36' transform='rotate%2845 0 0%29'/%3E%3Ccircle cx='0' cy='0' r='8'/%3E%3Crect x='78' y='-18' width='36' height='36'/%3E%3Crect x='78' y='-18' width='36' height='36' transform='rotate%2845 96 0%29'/%3E%3Ccircle cx='96' cy='0' r='8'/%3E%3Crect x='-18' y='78' width='36' height='36'/%3E%3Crect x='-18' y='78' width='36' height='36' transform='rotate%2845 0 96%29'/%3E%3Ccircle cx='0' cy='96' r='8'/%3E%3Crect x='78' y='78' width='36' height='36'/%3E%3Crect x='78' y='78' width='36' height='36' transform='rotate%2845 96 96%29'/%3E%3Ccircle cx='96' cy='96' r='8'/%3E%3Cpath d='M48 0v22M48 74v22M0 48h22M74 48h22M24 24l-6-6M72 24l6-6M24 72l-6 6M72 72l6 6'/%3E%3C/g%3E%3C/svg%3E");color:var(--ink);font-family:"Manrope",system-ui,sans-serif;font-size:16px;line-height:24px;font-weight:400;overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%}
-html[lang=ar] body{font-family:"Cairo",system-ui,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--cream);color:var(--ink);font:16.5px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:hidden;overflow-x:clip;-webkit-text-size-adjust:100%}
+html[lang=ar] body{font-family:"Cairo",system-ui,sans-serif;font-size:17px;line-height:1.8}
 html[lang=en] .ar,html[lang=ar] .en{display:none!important}
-h1,h2,h3,p{margin:0}
-h1,h2,h3{text-wrap:balance;color:var(--navy)}
-p,li,dd,summary,blockquote{text-wrap:pretty}
 a{color:inherit}
-svg{display:block}
-.ico{width:24px;height:24px;fill:currentColor;flex:none}
-/* text styles */
-.heading-1{font-size:60px;line-height:60px;font-weight:600}
-.heading-2{font-size:48px;line-height:48px;font-weight:600}
-.heading-3{font-size:36px;line-height:40px;font-weight:600}
-.heading-4{font-size:30px;line-height:36px;font-weight:600}
-.heading-5{font-size:24px;line-height:32px;font-weight:600}
-.heading-6{font-size:20px;line-height:28px;font-weight:600}
-.title-1{font-size:20px;line-height:28px;font-weight:500}
-.title-2{font-size:18px;line-height:28px;font-weight:500}
-.title-3{font-size:16px;line-height:24px;font-weight:500}
-.title-4{font-size:14px;line-height:20px;font-weight:500}
-.body-1{font-size:16px;line-height:24px;font-weight:600}
-.body-3{font-size:16px;line-height:24px;font-weight:400}
-.body-4{font-size:14px;line-height:20px;font-weight:600}
-.body-6{font-size:14px;line-height:20px;font-weight:400}
-.button-md{font-size:16px;line-height:24px;font-weight:600}
-.button-sm{font-size:14px;line-height:20px;font-weight:600}
-.caption-1{font-size:14px;line-height:20px;font-weight:500}
-.caption-3{font-size:12px;line-height:16px;font-weight:600}
-.caption-5{font-size:12px;line-height:16px;font-weight:400}
-@media(max-width:900px){.heading-1{font-size:36px;line-height:40px}.heading-2{font-size:30px;line-height:36px}.heading-3.rs{font-size:30px;line-height:36px}}
-@media(max-width:420px){.heading-1{font-size:30px;line-height:36px}}
-html[lang=ar] .heading-1,html[lang=ar] .heading-2,html[lang=ar] .heading-3,html[lang=ar] .heading-4{line-height:1.45}
-html[lang=ar] .body-3,html[lang=ar] .title-2,html[lang=ar] .title-1{line-height:1.8}
-/* layout */
-.wrap{max-width:1200px;margin-inline:auto;padding-inline:var(--s6)}
-@media(min-width:900px){.wrap{padding-inline:var(--s7)}}
-.band{padding-block:var(--s12)}
-@media(max-width:900px){.band{padding-block:var(--s10)}}
-.paper{background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='none' stroke='%23263C4A' stroke-opacity='.04' stroke-width='1.1'%3E%3Crect x='30' y='30' width='36' height='36'/%3E%3Crect x='30' y='30' width='36' height='36' transform='rotate%2845 48 48%29'/%3E%3Ccircle cx='48' cy='48' r='8'/%3E%3Crect x='-18' y='-18' width='36' height='36'/%3E%3Crect x='-18' y='-18' width='36' height='36' transform='rotate%2845 0 0%29'/%3E%3Ccircle cx='0' cy='0' r='8'/%3E%3Crect x='78' y='-18' width='36' height='36'/%3E%3Crect x='78' y='-18' width='36' height='36' transform='rotate%2845 96 0%29'/%3E%3Ccircle cx='96' cy='0' r='8'/%3E%3Crect x='-18' y='78' width='36' height='36'/%3E%3Crect x='-18' y='78' width='36' height='36' transform='rotate%2845 0 96%29'/%3E%3Ccircle cx='0' cy='96' r='8'/%3E%3Crect x='78' y='78' width='36' height='36'/%3E%3Crect x='78' y='78' width='36' height='36' transform='rotate%2845 96 96%29'/%3E%3Ccircle cx='96' cy='96' r='8'/%3E%3Cpath d='M48 0v22M48 74v22M0 48h22M74 48h22M24 24l-6-6M72 24l6-6M24 72l-6 6M72 72l6 6'/%3E%3C/g%3E%3C/svg%3E")}
-.dark{background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='none' stroke='%23FDF6F0' stroke-opacity='.06' stroke-width='1.1'%3E%3Crect x='30' y='30' width='36' height='36'/%3E%3Crect x='30' y='30' width='36' height='36' transform='rotate%2845 48 48%29'/%3E%3Ccircle cx='48' cy='48' r='8'/%3E%3Crect x='-18' y='-18' width='36' height='36'/%3E%3Crect x='-18' y='-18' width='36' height='36' transform='rotate%2845 0 0%29'/%3E%3Ccircle cx='0' cy='0' r='8'/%3E%3Crect x='78' y='-18' width='36' height='36'/%3E%3Crect x='78' y='-18' width='36' height='36' transform='rotate%2845 96 0%29'/%3E%3Ccircle cx='96' cy='0' r='8'/%3E%3Crect x='-18' y='78' width='36' height='36'/%3E%3Crect x='-18' y='78' width='36' height='36' transform='rotate%2845 0 96%29'/%3E%3Ccircle cx='0' cy='96' r='8'/%3E%3Crect x='78' y='78' width='36' height='36'/%3E%3Crect x='78' y='78' width='36' height='36' transform='rotate%2845 96 96%29'/%3E%3Ccircle cx='96' cy='96' r='8'/%3E%3Cpath d='M48 0v22M48 74v22M0 48h22M74 48h22M24 24l-6-6M72 24l6-6M24 72l-6 6M72 72l6 6'/%3E%3C/g%3E%3C/svg%3E");color:#DDE4E8}
-.dark h2,.dark h3{color:var(--cream)}
-.head{max-width:680px;margin-bottom:var(--s9)}
-.head .caption-1{color:var(--teal);display:block;margin-bottom:var(--s4)}
-.dark .head .caption-1{color:#8CC9C2}
-.head p{color:var(--muted);margin-top:var(--s5)}
-.dark .head p{color:#C3CED4}
-.orn{width:150px;height:20px;margin-top:var(--s6)}
-.skip{position:absolute;inset-inline-start:var(--s5);top:-100px;z-index:100;background:var(--navy);color:var(--cream);padding:var(--s3) var(--s4);border-radius:var(--r2);text-decoration:none}
-.skip:focus{top:var(--s5)}
-/* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s3);min-height:48px;padding:var(--s3) var(--s4);border-radius:var(--rf);border:1px solid transparent;text-decoration:none;cursor:pointer;font-family:inherit;transition:transform 500ms var(--ease),background-color 300ms var(--ease),opacity 300ms var(--ease)}
-.btn .ico{width:20px;height:20px}
-.btn.big{padding-inline:var(--s6)}
+img,svg{display:block}
+h1,h2,h3{color:var(--navy);margin:0;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,54px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;letter-spacing:-.01em}
+h3{font-size:20px;font-weight:700}
+html[lang=ar] h1,html[lang=ar] h2{letter-spacing:0;line-height:1.35}
+p{margin:0}
+.wrap{max-width:1200px;margin-inline:auto;padding-inline:max(5vw,18px)}
+.band{padding-block:clamp(56px,8vw,104px)}
+.band.paper{background:var(--paper)}
+.band.dark{background:var(--navy);color:#E9E1D8}
+.band.dark h2,.band.dark h3{color:var(--cream)}
+.lattice{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56'%3E%3Cg fill='none' stroke='%23FDF6F0' stroke-opacity='.07'%3E%3Crect x='14' y='14' width='28' height='28'/%3E%3Crect x='14' y='14' width='28' height='28' transform='rotate(45 28 28)'/%3E%3C/g%3E%3C/svg%3E")}
+.head{max-width:680px;margin-bottom:44px}
+.head p{color:var(--muted);margin-top:14px;font-size:18px}
+.band.dark .head p{color:#C9D3D8}
+.kicker{display:block;color:var(--teal);font-weight:700;font-size:15px;margin-bottom:10px}
+.band.dark .kicker{color:#8CC9C2}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .15s,background .15s}
 .btn:hover{transform:translateY(-2px)}
-.btn:active{transform:scale(.98)}
-:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
-.btn.primary{background:var(--wa);color:#fff}
-.btn.primary:hover{background:#178A3F}
-.btn.navy{background:var(--navy);color:var(--cream)}
-.btn.navy:hover{background:var(--navy-2)}
-.btn.ghost{background:transparent;border-color:var(--line);color:var(--navy)}
-.btn.ghost:hover{background:#fff}
+.btn:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.btn.primary{background:var(--navy);color:var(--cream)}
+.btn.primary:hover{background:var(--navy2)}
 .btn.light{background:var(--cream);color:var(--navy)}
-.cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s5)}
-/* nav: floating pill */
-.nav{position:fixed;top:var(--s4);inset-inline:0;z-index:50;display:flex;justify-content:center;padding-inline:var(--s4);pointer-events:none}
-.pill{pointer-events:auto;display:flex;align-items:center;gap:var(--s3);padding:var(--s3);padding-inline-start:var(--s5);background:rgba(253,246,240,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:var(--rf);box-shadow:0 8px 32px -16px rgba(29,48,60,.35);max-width:100%}
-.brand{display:flex;align-items:center;gap:var(--s3);text-decoration:none;color:var(--navy);flex:none}
-.brand svg{width:32px;height:30px;fill:var(--navy)}
-.links{display:flex;gap:var(--s1);list-style:none;margin:0 var(--s3);padding:0}
-.links a{display:block;padding:var(--s3) var(--s4);border-radius:var(--rf);text-decoration:none;color:var(--ink);transition:background-color 300ms var(--ease)}
-.links a:hover{background:rgba(38,60,74,.07)}
-.links a[aria-current=true]{background:var(--navy);color:var(--cream)}
-.lang{min-height:40px;padding:var(--s3) var(--s4);border-radius:var(--rf);border:1px solid var(--line);background:transparent;color:var(--navy);cursor:pointer;font-family:"Cairo","Manrope",sans-serif;transition:background-color 300ms var(--ease)}
-.lang:hover{background:#fff}
-.nav .btn{min-height:40px}
-.burger{display:none;width:40px;height:40px;border-radius:var(--rf);border:1px solid var(--line);background:transparent;cursor:pointer;position:relative}
-.burger i{position:absolute;left:11px;right:11px;height:2px;border-radius:2px;background:var(--navy);transition:transform 500ms var(--ease),opacity 300ms var(--ease)}
-.burger i:nth-child(1){top:13px}.burger i:nth-child(2){top:19px}.burger i:nth-child(3){top:25px}
-.nav.open .burger i:nth-child(1){transform:translateY(6px) rotate(45deg)}
-.nav.open .burger i:nth-child(2){opacity:0}
-.nav.open .burger i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
-.panel{display:none}
-@media(max-width:1000px){
- .links,.pill .btn.primary span.l{display:none}
- .burger{display:inline-block}
- .pill{width:100%;justify-content:space-between}
- .panel{display:flex;flex-direction:column;position:fixed;inset:0;z-index:40;padding:var(--s12) var(--s6) var(--s7);background:rgba(253,246,240,.94);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);opacity:0;visibility:hidden;transition:opacity 500ms var(--ease),visibility 0s 500ms}
- .nav.open+.panel{opacity:1;visibility:visible;transition:opacity 500ms var(--ease)}
- .panel a.pl{display:block;padding:var(--s5) 0;text-decoration:none;color:var(--navy);border-bottom:1px solid var(--line);opacity:0;transform:translateY(24px);transition:opacity 500ms var(--ease),transform 500ms var(--ease)}
- .nav.open+.panel a.pl{opacity:1;transform:none}
- .panel .btn{margin-top:var(--s7)}
+.btn.wa{background:var(--wa);color:#fff}
+.btn.ghost{border-color:var(--navy);color:var(--navy);background:transparent}
+.btn svg{width:20px;height:20px;flex:none}
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(253,246,240,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:18px;min-height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);font-weight:800;line-height:1.1;flex:none}
+.brand svg{width:44px;height:42px;fill:var(--navy)}
+.brand small{display:block;font-weight:600;font-size:12px;color:var(--muted)}
+.links{display:flex;gap:4px;margin-inline-start:auto;list-style:none;padding:0;margin-block:0}
+.links a{display:block;padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;color:var(--ink)}
+.links a:hover{background:var(--paper)}
+.tools{display:flex;gap:8px;align-items:center}
+.lang{min-height:44px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--navy);font:700 15px "Cairo","Plus Jakarta Sans",sans-serif;cursor:pointer}
+.nav .btn{min-height:44px;padding:8px 18px;font-size:15px}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer;align-items:center;justify-content:center}
+.burger svg{width:22px;height:22px;stroke:var(--navy)}
+@media(max-width:1060px){
+ .burger{display:inline-flex}
+ .links{display:none;position:absolute;inset-inline:0;top:100%;flex-direction:column;background:var(--cream);padding:10px max(5vw,18px) 18px;border-bottom:1px solid var(--line);box-shadow:0 18px 30px -20px rgba(0,0,0,.3)}
+ .nav.open .links{display:flex}
+ .links a{padding:14px 12px;font-size:17px}
+ .tools{margin-inline-start:auto}
 }
-@media(max-width:420px){.brand .bn{display:none}}
+@media(max-width:560px){.nav .btn.primary,.brand small{display:none}.brand{font-size:15px}}
 /* hero */
-.hero{padding-top:calc(var(--s12) + var(--s9));padding-bottom:var(--s12)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:var(--s10);align-items:center}
-.hero .caption-1{color:var(--teal);display:block;margin-bottom:var(--s5)}
-.hero h1{max-width:680px;background:linear-gradient(to right,#263C4A,#5E7684);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:var(--s2)}
-.hero .sub{max-width:680px;margin-top:var(--s6);color:var(--muted)}
-.hero .cta-row{margin-top:var(--s7)}
-.proof{display:flex;flex-wrap:wrap;gap:var(--s3) var(--s6);list-style:none;padding:0;margin:var(--s6) 0 0;color:var(--navy)}
-.proof li{display:flex;align-items:center;gap:var(--s3)}
-.proof .ico{width:20px;height:20px;color:var(--teal)}
-.arch{position:relative;width:100%;max-width:400px;justify-self:center;aspect-ratio:4/4.6}
-.arch>svg{width:100%;height:100%}
-.live{position:absolute;inset-inline-start:-8%;bottom:4%;width:min(280px,80%);background:#fff;border:1px solid var(--line);border-radius:var(--r4);padding:var(--s5);box-shadow:0 24px 48px -24px rgba(29,48,60,.55)}
-.live .row{display:flex;align-items:center;gap:var(--s3);color:var(--navy)}
-.dot{width:8px;height:8px;border-radius:var(--rf);background:#D9453B;box-shadow:0 0 0 4px rgba(217,69,59,.18)}
-.ayah{font-family:"Cairo",serif;font-size:20px;line-height:36px;color:var(--navy);direction:rtl;text-align:center;margin:var(--s4) 0 var(--s3)}
-.bar{height:8px;border-radius:var(--rf);background:var(--paper);overflow:hidden}.bar i{display:block;height:100%;width:64%;background:var(--teal);border-radius:var(--rf)}
-.live small{display:block;margin-top:var(--s3);color:var(--muted)}
-@media(max-width:900px){.hero{padding-top:calc(var(--s12) + var(--s6));padding-bottom:var(--s10)}.hero .wrap{grid-template-columns:minmax(0,1fr);gap:var(--s9)}.arch{max-width:340px}.live{inset-inline-start:0}}
-/* problem / solution */
-.about-text{max-width:680px;color:var(--muted);margin-top:calc(-1 * var(--s6));margin-bottom:var(--s9)}
-.ps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s6)}
-.ps-card{border-radius:var(--r5);padding:var(--s7);border:1px solid var(--line);background:#fff}
-.ps-card.good{background:var(--navy);border-color:var(--navy);color:#DDE4E8}
-.ps-card.good h3{color:var(--cream)}
-.ps-card ul{list-style:none;padding:0;margin:var(--s6) 0 0;display:grid;gap:var(--s5)}
-.ps-card li{display:flex;gap:var(--s4)}
-.ps-card .ico{color:#B4564C;margin-top:0}
-.ps-card.good .ico{color:#8CC9C2}
-@media(max-width:800px){.ps{grid-template-columns:minmax(0,1fr)}.ps-card{padding:var(--s6)}}
-/* benefits */
-.benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s6)}
-.benefit{background:#fff;border:1px solid var(--line);border-radius:var(--r5);padding:var(--s6)}
-.benefit .tile{width:48px;height:48px;border-radius:var(--r3);background:var(--teal-soft);color:var(--teal);display:grid;place-items:center;margin-bottom:var(--s6)}
-.benefit p{color:var(--muted);margin-top:var(--s3)}
-@media(max-width:1000px){.benefits{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.benefits{grid-template-columns:minmax(0,1fr)}}
-/* tagline reveal */
-.tagline{max-width:880px}
-.tagline p .w{color:rgba(38,60,74,.28);transition:color 500ms var(--ease)}
-.tagline p .w.on{color:var(--navy)}
-/* programs */
-.programs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--s6)}
-.prog{grid-column:span 2;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r5);padding:var(--s6)}
-.prog:nth-child(4),.prog:nth-child(5){grid-column:span 3}
-.prog .top{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);margin-bottom:var(--s6)}
-.prog .tile{width:48px;height:48px;border-radius:var(--r3);background:var(--navy);color:var(--cream);display:grid;place-items:center}
-.badge{padding:var(--s2) var(--s4);border-radius:var(--rf);background:var(--teal-soft);color:var(--teal)}
-.prog h3 small{display:block;margin-top:var(--s2);color:var(--teal)}
-.prog p{color:var(--muted);margin-top:var(--s4);flex:1}
-.prog dl{display:grid;grid-template-columns:1fr 1fr;gap:var(--s4);margin:var(--s6) 0 0;padding:var(--s5);border-radius:var(--r3);background:var(--cream)}
-.prog dt{color:var(--muted)}
-.prog dd{margin:0;color:var(--navy);white-space:nowrap}
-.more{display:inline-flex;align-items:center;gap:var(--s3);min-height:44px;margin-top:var(--s4);color:var(--navy);text-decoration:none}
-.more .ico{width:20px;height:20px;transition:transform 300ms var(--ease)}
-html[lang=ar] .more .ico{transform:scaleX(-1)}
-.more:hover .ico{transform:translateX(4px)}html[lang=ar] .more:hover .ico{transform:scaleX(-1) translateX(4px)}
-@media(max-width:1000px){.programs{grid-template-columns:repeat(2,minmax(0,1fr))}.prog,.prog:nth-child(4),.prog:nth-child(5){grid-column:auto}.prog:nth-child(5){grid-column:1/-1}}
-@media(max-width:620px){.programs{grid-template-columns:minmax(0,1fr)}.prog:nth-child(5){grid-column:auto}}
+.hero{padding-block:clamp(40px,6vw,80px) clamp(56px,7vw,96px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero p.lead{font-size:clamp(17px,1.6vw,19px);color:var(--muted);margin-top:20px;max-width:560px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 22px;list-style:none;padding:0;margin:30px 0 0;color:var(--navy);font-weight:600;font-size:15px}
+.facts li{display:flex;align-items:center;gap:8px}
+.facts li::before{content:"";width:10px;height:10px;background:var(--teal);transform:rotate(45deg);border-radius:2px;flex:none}
+.arch{position:relative;aspect-ratio:4/4.6;max-height:560px;width:100%;justify-self:center;max-width:480px}
+.arch>svg.frame{width:100%;height:100%}
+.live{position:absolute;inset-inline-start:-6%;bottom:-3%;width:min(290px,78%);background:#fff;border-radius:18px;padding:16px 18px;box-shadow:0 24px 50px -22px rgba(27,45,56,.55);border:1px solid var(--line);animation:float 6s ease-in-out infinite}
+.live .row{display:flex;align-items:center;gap:10px}
+.dot{width:9px;height:9px;border-radius:50%;background:#E0483E;box-shadow:0 0 0 4px rgba(224,72,62,.18)}
+.live b{color:var(--navy);font-size:15px}
+.live .who{display:flex;margin-top:12px}
+.av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;font-size:15px;border:3px solid #fff}
+.live .who .av+.av{margin-inline-start:-10px}
+.live .ayah{font-family:"Cairo",serif;font-size:22px;color:var(--navy);direction:rtl;text-align:center;margin:12px 0 6px;line-height:1.6}
+.bar{height:7px;border-radius:9px;background:var(--paper);overflow:hidden}.bar i{display:block;height:100%;width:64%;background:var(--teal);border-radius:9px}
+.live small{color:var(--muted);font-size:13px}
+@keyframes float{50%{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){.live{animation:none}html{scroll-behavior:auto}.btn:hover{transform:none}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.arch{max-width:340px}.live{inset-inline-start:0}}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.about .text p+p{margin-top:16px}
+.about .text p{color:#3C4D58;font-size:17.5px}
+.vision{margin-top:26px;padding:22px 24px;border-radius:18px;background:var(--navy);color:var(--cream)}
+.vision strong{display:block;color:#8CC9C2;margin-bottom:6px;font-size:15px}
+.ways{display:grid;gap:14px}
+.way{display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;padding:20px;background:#fff;border-radius:18px;border:1px solid var(--line)}
+.way .ic{width:52px;height:52px;border-radius:14px;background:var(--paper);display:grid;place-items:center}
+.way .ic svg{width:26px;height:26px;stroke:var(--navy);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.way p{color:var(--muted);font-size:15.5px;margin-top:4px}
+@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr)}}
+/* courses */
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.course{display:flex;flex-direction:column;background:#fff;border-radius:22px;padding:26px 24px;border:1px solid var(--line);box-shadow:0 14px 30px -26px rgba(27,45,56,.5)}
+.course .ic{width:60px;height:60px;border-radius:16px;background:var(--navy);display:grid;place-items:center;margin-bottom:18px;color:var(--cream)}
+.course .ic svg{width:30px;height:30px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.course .ic .glyph{font:800 30px/1 "Cairo",serif}
+.course.kids .ic{background:var(--teal)}
+.course p{color:var(--muted);font-size:15.5px;margin-top:10px;flex:1}
+.course ul{margin:14px 0 0;padding-inline-start:18px;color:#3C4D58;font-size:15px}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0 0;padding-top:16px;border-top:1px dashed var(--line)}
+.meta dt{font-size:13px;color:var(--muted)}
+.meta dd{margin:0;font-weight:700;color:var(--navy);font-size:15px}
+.tag{display:inline-block;align-self:flex-start;background:#E3F0EE;color:var(--teal);font-weight:700;font-size:13px;padding:4px 10px;border-radius:999px;margin-bottom:10px}
 /* steps */
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s6);list-style:none;padding:0;margin:0}
-.step{border:1px solid rgba(253,246,240,.16);border-radius:var(--r5);padding:var(--s7) var(--s6);background:rgba(253,246,240,.04)}
-.step .n{width:48px;height:48px;display:grid;place-items:center;position:relative;isolation:isolate;color:var(--navy);margin-bottom:var(--s6)}
-.step .n::before,.step .n::after{content:"";position:absolute;inset:6px;background:var(--cream);border-radius:var(--r1);z-index:-1}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;list-style:none;padding:0;margin:0;counter-reset:s}
+.step{position:relative;padding:30px 26px;border-radius:22px;background:rgba(253,246,240,.06);border:1px solid rgba(253,246,240,.16)}
+.step .n{width:56px;height:56px;display:grid;place-items:center;margin-bottom:18px;position:relative;color:var(--navy);font-weight:800;font-size:20px}
+.step .n::before,.step .n::after{content:"";position:absolute;inset:6px;background:var(--cream);border-radius:4px;z-index:-1}
 .step .n::after{transform:rotate(45deg)}
-.step p{color:#C3CED4;margin-top:var(--s3)}
-.dark .cta-row{margin-top:var(--s9)}
-@media(max-width:800px){.steps{grid-template-columns:minmax(0,1fr)}}
+.step .n{z-index:0;isolation:isolate}
+.step p{margin-top:10px;color:#C9D3D8}
+.steps-cta{margin-top:36px;display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
 /* pricing */
-.ptabs{display:flex;gap:var(--s3);overflow-x:auto;max-width:100%;padding-bottom:var(--s2);margin-bottom:var(--s6);overscroll-behavior-x:contain}
-.ptabs button{flex:none;min-height:44px;padding:var(--s3) var(--s5);border-radius:var(--rf);border:1px solid var(--line);background:#fff;color:var(--navy);font-family:inherit;cursor:pointer;transition:background-color 300ms var(--ease),color 300ms var(--ease)}
-.ptabs button:hover{background:var(--cream)}
+.ptabs{display:flex;max-width:100%;overscroll-behavior-x:contain;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:22px;scrollbar-width:thin}
+.ptabs button{flex:none;min-height:46px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--navy);font-weight:700;font-size:15px;font-family:inherit;cursor:pointer}
 .ptabs button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:var(--cream)}
-.ppanel{background:#fff;border:1px solid var(--line);border-radius:var(--r5);padding:var(--s6)}
+.ppanel{background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(18px,3vw,28px)}
 .ppanel[hidden]{display:none}
-.psub{color:var(--teal);margin-bottom:var(--s5)}
-.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s4)}
-.tier{border:1px solid var(--line);border-radius:var(--r3);padding:var(--s6) var(--s4);text-align:center;background:var(--cream)}
-.tier.mid{background:var(--navy);border-color:var(--navy);color:#C3CED4}
-.tier .nm{color:var(--teal)}.tier.mid .nm{color:#8CC9C2}
-.tier .pr{color:var(--navy);margin:var(--s3) 0;font-family:"Manrope",sans-serif}.tier.mid .pr{color:var(--cream)}
-.tier .d{display:block;color:var(--muted)}.tier.mid .d{color:#C3CED4}
-.tip{margin-top:var(--s5);padding:var(--s4) var(--s5);border-radius:var(--r3);background:var(--teal-soft);color:#24534F}
-.assure{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s4);margin-top:var(--s7)}
-.assure>span{display:inline-flex;align-items:center;gap:var(--s3);padding:var(--s3) var(--s4);border-radius:var(--rf);border:1px solid var(--line);background:#fff;color:var(--navy)}
-.assure .ico{width:20px;height:20px;color:var(--teal)}
-.pricing-cta{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s5);margin-top:var(--s7)}
-.pricing-cta p{color:var(--muted)}
-@media(max-width:560px){.tiers{gap:var(--s3)}.tier{padding:var(--s5) var(--s3)}.tier .pr{font-size:24px;line-height:32px}}
+.psub{font-weight:700;color:var(--teal);margin-bottom:16px}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tier{border:1px solid var(--line);border-radius:18px;padding:18px 12px;text-align:center;background:var(--cream)}
+.tier.mid{background:var(--navy);border-color:var(--navy);color:#DCE3E7}
+.tier b{display:block;font-size:14px;color:var(--teal)}
+.tier.mid b{color:#8CC9C2}
+.tier .price{font-size:clamp(28px,4vw,40px);font-weight:800;color:var(--navy);margin:6px 0 8px;line-height:1;font-family:"Plus Jakarta Sans",sans-serif}
+.tier.mid .price{color:var(--cream)}
+.tier span.d{display:block;font-size:14px;color:var(--muted);white-space:nowrap}
+.tier.mid span.d{color:#C9D3D8}
+.tip{margin-top:16px;padding:12px 16px;border-radius:14px;background:#E3F0EE;color:#24534F;font-size:15px}
+.perks{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.perks>span{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;border:1.5px solid rgba(44,120,115,.35);color:var(--navy);font-weight:700;font-size:14.5px;background:#fff}
+.perks>span::before{content:"";width:9px;height:9px;background:var(--teal);transform:rotate(45deg);flex:none}
+.pcta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media(max-width:560px){.tiers{gap:8px}.tier{padding:14px 6px}.tier span.d{font-size:12.5px;white-space:normal}.tier b{font-size:13px}}
 /* faq */
-.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:var(--s10);align-items:start}
-.faq details{border:1px solid var(--line);border-radius:var(--r4);background:#fff;margin-bottom:var(--s3)}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:var(--s5);padding:var(--s5) var(--s6);color:var(--navy);min-height:56px}
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:start}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 4px;font-weight:700;font-size:17.5px;color:var(--navy);min-height:44px}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary .pm{flex:none;width:32px;height:32px;border-radius:var(--rf);background:var(--paper);position:relative;transition:transform 500ms var(--ease),background-color 300ms var(--ease)}
-.faq summary .pm::before,.faq summary .pm::after{content:"";position:absolute;left:10px;right:10px;top:15px;height:2px;background:var(--navy);border-radius:2px}
-.faq summary .pm::after{transform:rotate(90deg)}
-.faq details[open] .pm{transform:rotate(45deg)}
-.faq details p{padding:0 var(--s6) var(--s6);color:var(--muted)}
-@media(max-width:860px){.faq{grid-template-columns:minmax(0,1fr);gap:var(--s7)}}
-/* final cta + contact */
-.final{background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='none' stroke='%23FDF6F0' stroke-opacity='.06' stroke-width='1.1'%3E%3Crect x='30' y='30' width='36' height='36'/%3E%3Crect x='30' y='30' width='36' height='36' transform='rotate%2845 48 48%29'/%3E%3Ccircle cx='48' cy='48' r='8'/%3E%3Crect x='-18' y='-18' width='36' height='36'/%3E%3Crect x='-18' y='-18' width='36' height='36' transform='rotate%2845 0 0%29'/%3E%3Ccircle cx='0' cy='0' r='8'/%3E%3Crect x='78' y='-18' width='36' height='36'/%3E%3Crect x='78' y='-18' width='36' height='36' transform='rotate%2845 96 0%29'/%3E%3Ccircle cx='96' cy='0' r='8'/%3E%3Crect x='-18' y='78' width='36' height='36'/%3E%3Crect x='-18' y='78' width='36' height='36' transform='rotate%2845 0 96%29'/%3E%3Ccircle cx='0' cy='96' r='8'/%3E%3Crect x='78' y='78' width='36' height='36'/%3E%3Crect x='78' y='78' width='36' height='36' transform='rotate%2845 96 96%29'/%3E%3Ccircle cx='96' cy='96' r='8'/%3E%3Cpath d='M48 0v22M48 74v22M0 48h22M74 48h22M24 24l-6-6M72 24l6-6M24 72l-6 6M72 72l6 6'/%3E%3C/g%3E%3C/svg%3E");color:#DDE4E8}
-.final .grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:var(--s10);align-items:start}
-.final h2{color:var(--cream)}
-.final .lead{color:#C3CED4;margin-top:var(--s5)}
-.final .cta-row{margin-top:var(--s7)}
-.mail{display:inline-flex;align-items:center;gap:var(--s3);color:#DDE4E8;text-decoration:none;min-height:44px}
-.mail b{direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere;font-weight:500}
-form{background:var(--cream);color:var(--ink);border-radius:var(--r5);padding:var(--s7);display:grid;grid-template-columns:1fr 1fr;gap:var(--s5)}
-form h3{grid-column:1/-1}
-.full{grid-column:1/-1}
-.field{display:grid;gap:var(--s3)}
-.field label{color:var(--navy)}
-.field label em{font-style:normal;color:#B4564C}
-input,select,textarea{width:100%;font:inherit;font-size:16px;line-height:24px;padding:var(--s4) var(--s4);border-radius:var(--r3);border:1px solid #D9CCBF;background:#fff;color:var(--ink);min-height:48px;transition:border-color 300ms var(--ease)}
-textarea{min-height:112px;resize:vertical}
+.faq summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;background:var(--paper);display:grid;place-items:center;font-size:22px;font-weight:600;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg);background:var(--navy);color:var(--cream)}
+.faq details p{padding:0 4px 22px;color:var(--muted)}
+@media(max-width:820px){.faq{grid-template-columns:minmax(0,1fr)}}
+/* contact / footer */
+footer{background:var(--navy);color:#DCE3E7}
+.contact{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.contact h2{color:var(--cream)}
+.contact .intro p{margin-top:14px;color:#C9D3D8;font-size:17.5px}
+.channels{display:grid;gap:12px;margin-top:28px}
+.channel{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;background:rgba(253,246,240,.07);border:1px solid rgba(253,246,240,.14);text-decoration:none;color:var(--cream)}
+.channel svg{width:26px;height:26px;flex:none}
+.channel small{display:block;color:#AFC0C8;font-size:13px}
+.channel b{font-weight:700;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}
+form{background:var(--cream);color:var(--ink);border-radius:24px;padding:clamp(22px,3vw,34px);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form .full{grid-column:1/-1}
+label{display:grid;gap:6px;font-weight:700;font-size:14.5px;color:var(--navy)}
+input,select,textarea{width:100%;font:16px/1.4 inherit;font-family:inherit;padding:13px 14px;border-radius:12px;border:1.5px solid #D9CCBF;background:#fff;color:var(--ink);min-height:48px}
+textarea{min-height:110px;resize:vertical}
 input:focus,select:focus,textarea:focus{border-color:var(--teal)}
-.field.bad input{border-color:#B4564C}
-.err{color:#A2443B;display:none}
-.field.bad .err{display:block}
 form .btn{grid-column:1/-1}
-.ok{grid-column:1/-1;display:none;padding:var(--s5);border-radius:var(--r3);background:var(--teal-soft);color:var(--navy)}
-.ok.show{display:block}
-.ok .btn{margin-top:var(--s4)}
-@media(max-width:860px){.final .grid{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:520px){form{grid-template-columns:minmax(0,1fr);padding:var(--s6)}}
-footer{background:var(--navy-2);color:#C3CED4;padding-block:var(--s7)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:var(--s6);align-items:center;justify-content:space-between}
-footer .brand{color:var(--cream)}footer .brand svg{fill:var(--cream)}
-footer nav{display:flex;flex-wrap:wrap;gap:var(--s3) var(--s6)}
-footer nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
-footer nav a:hover{color:var(--cream)}
-.fab{position:fixed;inset-inline-end:var(--s5);bottom:var(--s5);z-index:30;width:56px;height:56px;border-radius:var(--rf);background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 12px 32px -12px rgba(0,0,0,.45);transition:transform 500ms var(--ease)}
-.fab:hover{transform:translateY(-2px)}.fab .ico{width:28px;height:28px}
-@media(max-width:700px){footer{padding-bottom:var(--s12)}}
-/* reveal */
-.js [data-reveal]{opacity:0;transform:translateY(32px);transition:opacity 700ms var(--ease),transform 700ms var(--ease)}
-.js [data-reveal].in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){
- html{scroll-behavior:auto}
- *,*::before,*::after{transition-duration:200ms!important;transition-property:opacity,color,background-color!important}
- .js [data-reveal]{transform:none}
- .btn:hover,.btn:active,.fab:hover{transform:none}
-}
+.sent{grid-column:1/-1;display:none;padding:18px;border-radius:14px;background:#E3F0EE;color:var(--navy)}
+.sent.show{display:block}
+.sent .btn{margin-top:12px}
+@media(max-width:820px){.contact{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
+.foot{border-top:1px solid rgba(253,246,240,.14);padding-block:34px;display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between}
+.foot .brand{color:var(--cream)}.foot .brand svg{fill:var(--cream)}.foot .brand small{color:#AFC0C8}
+.social{display:flex;gap:10px}
+.social a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(253,246,240,.08);border:1px solid rgba(253,246,240,.16)}
+.social a:hover{background:rgba(253,246,240,.18)}
+.social svg{width:20px;height:20px;fill:var(--cream)}
+.copy{width:100%;font-size:14px;color:#AFC0C8}
+.fab{position:fixed;inset-inline-end:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.45)}
+.fab svg{width:32px;height:32px;fill:#fff}
+
+/* islamic ornament */
+.frieze{height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='22'%3E%3Crect width='44' height='22' fill='%23263C4A'/%3E%3Cg fill='none' stroke='%23FDF6F0' stroke-opacity='.75' stroke-width='1.1'%3E%3Crect x='16' y='5' width='12' height='12'/%3E%3Crect x='16' y='5' width='12' height='12' transform='rotate%2845 22 11%29'/%3E%3Cpath d='M0 11h11M33 11h11'/%3E%3Ccircle cx='0' cy='11' r='3'/%3E%3Ccircle cx='44' cy='11' r='3'/%3E%3C/g%3E%3Cpath d='M0 1.5h44M0 20.5h44' stroke='%23C9B8A4' stroke-width='1'/%3E%3C/svg%3E") repeat-x;background-size:auto 22px}
+body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='none' stroke='%23263C4A' stroke-opacity='.035' stroke-width='1.1'%3E%3Crect x='30' y='30' width='36' height='36'/%3E%3Crect x='30' y='30' width='36' height='36' transform='rotate%2845 48 48%29'/%3E%3Ccircle cx='48' cy='48' r='8'/%3E%3Crect x='-18' y='-18' width='36' height='36'/%3E%3Crect x='-18' y='-18' width='36' height='36' transform='rotate%2845 0 0%29'/%3E%3Ccircle cx='0' cy='0' r='8'/%3E%3Crect x='78' y='-18' width='36' height='36'/%3E%3Crect x='78' y='-18' width='36' height='36' transform='rotate%2845 96 0%29'/%3E%3Ccircle cx='96' cy='0' r='8'/%3E%3Crect x='-18' y='78' width='36' height='36'/%3E%3Crect x='-18' y='78' width='36' height='36' transform='rotate%2845 0 96%29'/%3E%3Ccircle cx='0' cy='96' r='8'/%3E%3Crect x='78' y='78' width='36' height='36'/%3E%3Crect x='78' y='78' width='36' height='36' transform='rotate%2845 96 96%29'/%3E%3Ccircle cx='96' cy='96' r='8'/%3E%3Cpath d='M48 0v22M48 74v22M0 48h22M74 48h22M24 24l-6-6M72 24l6-6M24 72l-6 6M72 72l6 6'/%3E%3C/g%3E%3C/svg%3E")}
+.band.paper{background-color:var(--paper);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='none' stroke='%23263C4A' stroke-opacity='.05' stroke-width='1.1'%3E%3Crect x='30' y='30' width='36' height='36'/%3E%3Crect x='30' y='30' width='36' height='36' transform='rotate%2845 48 48%29'/%3E%3Ccircle cx='48' cy='48' r='8'/%3E%3Crect x='-18' y='-18' width='36' height='36'/%3E%3Crect x='-18' y='-18' width='36' height='36' transform='rotate%2845 0 0%29'/%3E%3Ccircle cx='0' cy='0' r='8'/%3E%3Crect x='78' y='-18' width='36' height='36'/%3E%3Crect x='78' y='-18' width='36' height='36' transform='rotate%2845 96 0%29'/%3E%3Ccircle cx='96' cy='0' r='8'/%3E%3Crect x='-18' y='78' width='36' height='36'/%3E%3Crect x='-18' y='78' width='36' height='36' transform='rotate%2845 0 96%29'/%3E%3Ccircle cx='0' cy='96' r='8'/%3E%3Crect x='78' y='78' width='36' height='36'/%3E%3Crect x='78' y='78' width='36' height='36' transform='rotate%2845 96 96%29'/%3E%3Ccircle cx='96' cy='96' r='8'/%3E%3Cpath d='M48 0v22M48 74v22M0 48h22M74 48h22M24 24l-6-6M72 24l6-6M24 72l-6 6M72 72l6 6'/%3E%3C/g%3E%3C/svg%3E")}
+.hero{position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='none' stroke='%23263C4A' stroke-opacity='.12' stroke-width='1.1'%3E%3Crect x='30' y='30' width='36' height='36'/%3E%3Crect x='30' y='30' width='36' height='36' transform='rotate%2845 48 48%29'/%3E%3Ccircle cx='48' cy='48' r='8'/%3E%3Crect x='-18' y='-18' width='36' height='36'/%3E%3Crect x='-18' y='-18' width='36' height='36' transform='rotate%2845 0 0%29'/%3E%3Ccircle cx='0' cy='0' r='8'/%3E%3Crect x='78' y='-18' width='36' height='36'/%3E%3Crect x='78' y='-18' width='36' height='36' transform='rotate%2845 96 0%29'/%3E%3Ccircle cx='96' cy='0' r='8'/%3E%3Crect x='-18' y='78' width='36' height='36'/%3E%3Crect x='-18' y='78' width='36' height='36' transform='rotate%2845 0 96%29'/%3E%3Ccircle cx='0' cy='96' r='8'/%3E%3Crect x='78' y='78' width='36' height='36'/%3E%3Crect x='78' y='78' width='36' height='36' transform='rotate%2845 96 96%29'/%3E%3Ccircle cx='96' cy='96' r='8'/%3E%3Cpath d='M48 0v22M48 74v22M0 48h22M74 48h22M24 24l-6-6M72 24l6-6M24 72l-6 6M72 72l6 6'/%3E%3C/g%3E%3C/svg%3E");-webkit-mask-image:linear-gradient(to bottom,#000 0%,rgba(0,0,0,.5) 40%,transparent 85%);mask-image:linear-gradient(to bottom,#000 0%,rgba(0,0,0,.5) 40%,transparent 85%)}
+.head h2::after,.about .text h2::after{content:"";display:block;width:150px;height:20px;margin-top:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='20'%3E%3Cg fill='none' stroke-width='1.4'%3E%3Cpath d='M0 10h58M92 10h58' stroke='%232C7873' stroke-opacity='.6'/%3E%3Crect x='68' y='3' width='14' height='14' stroke='%23263C4A'/%3E%3Crect x='68' y='3' width='14' height='14' stroke='%23263C4A' transform='rotate%2845 75 10%29'/%3E%3Cpath d='M50 10l4-4 4 4-4 4zM92 10l4-4 4 4-4 4z' fill='%232C7873' stroke='none'/%3E%3C/g%3E%3C/svg%3E") no-repeat}
+.band.dark .head h2::after,footer h2::after{content:"";display:block;width:150px;height:20px;margin-top:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='20'%3E%3Cg fill='none' stroke-width='1.4'%3E%3Cpath d='M0 10h58M92 10h58' stroke='%238CC9C2' stroke-opacity='.6'/%3E%3Crect x='68' y='3' width='14' height='14' stroke='%23FDF6F0'/%3E%3Crect x='68' y='3' width='14' height='14' stroke='%23FDF6F0' transform='rotate%2845 75 10%29'/%3E%3Cpath d='M50 10l4-4 4 4-4 4zM92 10l4-4 4 4-4 4z' fill='%238CC9C2' stroke='none'/%3E%3C/g%3E%3C/svg%3E") no-repeat}
+.lattice{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='none' stroke='%23FDF6F0' stroke-opacity='.08' stroke-width='1.1'%3E%3Crect x='30' y='30' width='36' height='36'/%3E%3Crect x='30' y='30' width='36' height='36' transform='rotate%2845 48 48%29'/%3E%3Ccircle cx='48' cy='48' r='8'/%3E%3Crect x='-18' y='-18' width='36' height='36'/%3E%3Crect x='-18' y='-18' width='36' height='36' transform='rotate%2845 0 0%29'/%3E%3Ccircle cx='0' cy='0' r='8'/%3E%3Crect x='78' y='-18' width='36' height='36'/%3E%3Crect x='78' y='-18' width='36' height='36' transform='rotate%2845 96 0%29'/%3E%3Ccircle cx='96' cy='0' r='8'/%3E%3Crect x='-18' y='78' width='36' height='36'/%3E%3Crect x='-18' y='78' width='36' height='36' transform='rotate%2845 0 96%29'/%3E%3Ccircle cx='0' cy='96' r='8'/%3E%3Crect x='78' y='78' width='36' height='36'/%3E%3Crect x='78' y='78' width='36' height='36' transform='rotate%2845 96 96%29'/%3E%3Ccircle cx='96' cy='96' r='8'/%3E%3Cpath d='M48 0v22M48 74v22M0 48h22M74 48h22M24 24l-6-6M72 24l6-6M24 72l-6 6M72 72l6 6'/%3E%3C/g%3E%3C/svg%3E")}
+footer{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cg fill='none' stroke='%23FDF6F0' stroke-opacity='.06' stroke-width='1.1'%3E%3Crect x='30' y='30' width='36' height='36'/%3E%3Crect x='30' y='30' width='36' height='36' transform='rotate%2845 48 48%29'/%3E%3Ccircle cx='48' cy='48' r='8'/%3E%3Crect x='-18' y='-18' width='36' height='36'/%3E%3Crect x='-18' y='-18' width='36' height='36' transform='rotate%2845 0 0%29'/%3E%3Ccircle cx='0' cy='0' r='8'/%3E%3Crect x='78' y='-18' width='36' height='36'/%3E%3Crect x='78' y='-18' width='36' height='36' transform='rotate%2845 96 0%29'/%3E%3Ccircle cx='96' cy='0' r='8'/%3E%3Crect x='-18' y='78' width='36' height='36'/%3E%3Crect x='-18' y='78' width='36' height='36' transform='rotate%2845 0 96%29'/%3E%3Ccircle cx='0' cy='96' r='8'/%3E%3Crect x='78' y='78' width='36' height='36'/%3E%3Crect x='78' y='78' width='36' height='36' transform='rotate%2845 96 96%29'/%3E%3Ccircle cx='96' cy='96' r='8'/%3E%3Cpath d='M48 0v22M48 74v22M0 48h22M74 48h22M24 24l-6-6M72 24l6-6M24 72l-6 6M72 72l6 6'/%3E%3C/g%3E%3C/svg%3E")}
 </style>
-<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<a class="skip" href="#main"><span class="en">Skip to content</span><span class="ar">انتقل إلى المحتوى</span></a>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
- <symbol id="logo"><path fill-rule="evenodd" d="M1461 2345C1482 2341 1497 2330 1509 2311C1518 2296 1522 2287 1539 2236C1542 2227 1547 2214 1550 2205C1553 2196 1561 2174 1568 2155C1574 2136 1581 2118 1582 2115C1587 2101 1586 2101 1558 2101C1532 2102 1537 2095 1517 2154C1508 2181 1500 2205 1499 2206C1497 2209 1495 2204 1482 2166C1463 2108 1461 2105 1459 2103C1454 2098 1405 2101 1405 2105C1405 2106 1425 2158 1439 2194C1442 2201 1445 2210 1446 2212C1448 2219 1463 2257 1467 2267C1474 2286 1463 2299 1437 2303C1422 2304 1423 2303 1423 2326C1423 2343 1424 2344 1425 2346C1429 2348 1449 2347 1461 2345ZM1649 2345C1679 2340 1698 2320 1713 2278C1715 2273 1718 2263 1721 2256C1723 2249 1728 2235 1732 2224C1735 2214 1739 2203 1740 2200C1741 2197 1746 2183 1750 2170C1778 2093 1778 2101 1747 2101C1720 2101 1725 2094 1705 2155C1688 2206 1687 2210 1684 2206C1683 2205 1675 2182 1666 2155C1646 2094 1652 2101 1621 2101C1589 2101 1591 2100 1598 2118C1608 2144 1611 2153 1622 2180C1626 2191 1631 2205 1633 2211C1636 2217 1642 2234 1648 2249C1659 2277 1659 2279 1655 2286C1649 2296 1639 2302 1624 2303C1611 2304 1611 2304 1611 2326C1612 2349 1615 2351 1649 2345ZM299 2326C302 2323 303 2321 327 2250C336 2222 339 2214 341 2212C345 2209 606 2209 609 2213C610 2214 619 2238 628 2267C647 2325 647 2325 651 2327C654 2328 809 2328 812 2327C815 2325 815 2324 806 2299C801 2287 793 2264 788 2248C783 2233 774 2210 770 2198C766 2185 758 2165 754 2153C748 2134 742 2117 732 2091C731 2087 726 2074 722 2062C718 2049 711 2029 707 2018C702 2006 696 1988 692 1976C688 1966 683 1952 681 1947C680 1942 675 1930 672 1920C669 1910 664 1898 662 1892C660 1885 656 1873 652 1864C649 1856 644 1840 640 1830C637 1820 632 1805 629 1798C626 1791 621 1776 617 1764C613 1754 608 1738 605 1730C602 1723 598 1711 596 1704C579 1656 576 1647 573 1645C570 1642 388 1642 384 1645C383 1646 380 1654 377 1662C374 1670 371 1679 369 1683C367 1690 350 1737 344 1755C342 1761 337 1774 334 1783C327 1802 316 1835 307 1859C296 1891 288 1914 283 1926C281 1932 277 1945 273 1954C262 1985 256 2004 250 2020C247 2029 240 2047 236 2060C232 2072 224 2092 220 2104C212 2128 202 2155 193 2181C190 2190 186 2200 185 2204C184 2207 179 2220 174 2234C170 2247 164 2264 161 2272C142 2324 142 2323 145 2326C148 2329 296 2329 299 2326ZM988 2326C991 2324 991 1247 988 1244C986 1241 855 1241 852 1244C849 1247 849 2324 852 2326C854 2328 862 2328 920 2328C978 2328 986 2328 988 2326ZM1902 2285C1929 2278 1961 2253 1955 2244C1953 2241 1925 2224 1923 2224C1922 2224 1918 2227 1914 2230C1886 2256 1843 2250 1828 2219C1822 2207 1817 2208 1894 2208C1974 2208 1965 2210 1964 2189C1964 2135 1927 2098 1873 2098C1754 2098 1737 2264 1854 2287C1862 2289 1893 2287 1902 2285ZM1306 2285C1314 2284 1326 2279 1332 2276C1337 2273 1340 2274 1341 2278C1342 2284 1343 2284 1366 2284C1395 2284 1391 2297 1391 2193C1391 2087 1395 2101 1366 2101C1344 2101 1343 2101 1341 2107C1339 2113 1338 2113 1328 2108C1273 2083 1207 2117 1196 2176C1185 2242 1239 2295 1306 2285ZM2103 2285C2167 2274 2199 2197 2163 2142C2137 2103 2085 2088 2044 2108C2031 2115 2032 2116 2032 2077C2032 2036 2035 2040 2007 2040C1978 2040 1982 2021 1982 2162C1982 2303 1978 2284 2007 2284C2029 2284 2030 2284 2032 2279C2033 2274 2035 2273 2042 2277C2057 2285 2081 2288 2103 2285ZM1144 2282C1146 2280 1146 2279 1146 2188C1146 2105 1146 2095 1148 2094C1148 2093 1149 2092 1149 2092C1149 2092 1164 2091 1183 2091C1224 2090 1219 2094 1219 2065C1219 2036 1234 2040 1118 2040C1002 2040 1017 2036 1017 2065C1017 2094 1012 2090 1053 2091C1085 2091 1087 2092 1089 2093C1090 2095 1090 2110 1090 2188C1090 2299 1086 2284 1118 2284C1141 2284 1142 2284 1144 2282ZM1280 2241C1236 2230 1231 2168 1272 2148C1299 2136 1334 2153 1340 2182C1349 2218 1316 2250 1280 2241ZM2070 2241C2017 2229 2019 2156 2072 2145C2107 2138 2136 2170 2128 2206C2122 2231 2095 2248 2070 2241ZM1829 2169C1827 2167 1828 2164 1832 2158C1849 2132 1892 2132 1909 2158C1913 2164 1914 2167 1912 2169C1909 2172 1832 2172 1829 2169ZM392 2072C385 2071 385 2074 416 1981C471 1813 471 1814 474 1813C476 1813 479 1819 490 1854C492 1858 508 1909 527 1965C560 2065 562 2070 558 2072C557 2072 398 2073 392 2072ZM1461 1961C1474 1959 1484 1955 1494 1950C1504 1945 1506 1945 1506 1953C1506 1960 1507 1960 1539 1960C1567 1960 1568 1960 1570 1958C1573 1955 1573 1722 1570 1719C1568 1718 1562 1718 1539 1718C1506 1718 1506 1718 1506 1726C1506 1734 1504 1735 1492 1729C1418 1691 1328 1737 1315 1818C1301 1906 1372 1977 1461 1961ZM1123 1958C1125 1957 1125 1957 1125 1895C1125 1815 1122 1819 1153 1857C1164 1872 1177 1888 1181 1893C1185 1898 1198 1915 1210 1930C1238 1964 1228 1960 1280 1960C1335 1960 1332 1963 1310 1936C1304 1928 1292 1914 1284 1904C1277 1895 1261 1876 1249 1862C1199 1800 1199 1800 1200 1797C1200 1796 1207 1786 1215 1776C1223 1766 1236 1750 1244 1740C1252 1730 1260 1719 1263 1716C1266 1712 1276 1699 1286 1686C1296 1674 1308 1659 1312 1654C1323 1640 1324 1638 1319 1637C1314 1635 1246 1636 1242 1637C1238 1639 1237 1640 1161 1740C1129 1782 1129 1782 1126 1779C1125 1778 1125 1761 1125 1709C1125 1651 1125 1640 1124 1638C1121 1635 1056 1635 1053 1638C1051 1642 1051 1956 1054 1958C1056 1961 1119 1961 1123 1958ZM1666 1959C1668 1956 1669 1641 1666 1638C1662 1635 1606 1635 1603 1639C1600 1642 1600 1956 1603 1958C1606 1961 1663 1961 1666 1959ZM1757 1958C1760 1956 1760 1724 1757 1720C1755 1717 1698 1717 1695 1720C1692 1722 1692 1955 1695 1958C1697 1961 1754 1961 1757 1958ZM1849 1958C1851 1957 1851 1949 1851 1884C1852 1805 1851 1807 1860 1795C1877 1770 1916 1767 1932 1790C1940 1802 1939 1798 1940 1882C1940 1955 1941 1957 1942 1959C1946 1961 2000 1961 2003 1958C2005 1956 2005 1955 2005 1889C2005 1816 2005 1813 2011 1800C2016 1790 2028 1779 2038 1777C2066 1770 2084 1779 2092 1803C2094 1809 2094 1811 2095 1883C2095 1955 2096 1957 2097 1959C2101 1961 2157 1961 2159 1958C2162 1953 2160 1793 2157 1781C2138 1711 2054 1690 1992 1741C1987 1745 1985 1744 1976 1736C1948 1709 1900 1706 1865 1729C1852 1738 1850 1738 1850 1727C1850 1718 1851 1718 1817 1718C1788 1718 1788 1718 1787 1720C1784 1724 1784 1955 1787 1958C1789 1961 1847 1961 1849 1958ZM1430 1904C1388 1899 1364 1846 1386 1808C1423 1743 1523 1784 1504 1857C1496 1889 1466 1908 1430 1904ZM1757 1695C1760 1692 1760 1642 1758 1638C1756 1637 1755 1636 1726 1636C1689 1636 1693 1633 1693 1667C1693 1701 1689 1697 1726 1697C1754 1697 1755 1697 1757 1695ZM819 1560C819 1559 819 1549 819 1540C818 1519 819 1520 808 1516C804 1515 796 1511 790 1507C757 1489 707 1471 650 1455C644 1453 636 1451 632 1450C606 1443 559 1432 528 1426C475 1416 464 1416 359 1416C313 1417 269 1417 261 1418C253 1418 239 1419 230 1420C184 1423 182 1424 190 1446C198 1465 197 1464 213 1462C229 1459 249 1456 252 1456C255 1456 261 1455 266 1454C305 1449 400 1448 449 1454C456 1454 467 1456 472 1456C507 1459 578 1473 617 1485C623 1486 633 1489 639 1491C687 1505 768 1538 806 1560C814 1565 818 1565 819 1560ZM1034 1558C1056 1546 1099 1526 1123 1517C1130 1514 1138 1511 1139 1511C1148 1507 1194 1491 1204 1489C1207 1488 1215 1486 1221 1484C1227 1482 1237 1480 1242 1478C1248 1477 1256 1475 1260 1474C1264 1473 1272 1471 1278 1470C1285 1469 1292 1467 1296 1466C1304 1465 1319 1462 1348 1458C1411 1449 1520 1447 1566 1454C1570 1455 1577 1455 1584 1456C1594 1457 1601 1458 1622 1462C1639 1464 1638 1465 1646 1446C1654 1425 1651 1423 1615 1421C1556 1417 1558 1417 1464 1417C1365 1416 1363 1417 1332 1422C1325 1423 1315 1425 1308 1426C1283 1430 1240 1440 1204 1450C1134 1469 1077 1490 1044 1509C1039 1512 1031 1515 1027 1517C1016 1521 1017 1521 1017 1543C1017 1568 1017 1567 1034 1558ZM818 1470C821 1467 821 1451 819 1445C815 1436 802 1428 753 1406C709 1386 625 1359 587 1352C585 1352 574 1350 564 1348C514 1338 474 1333 414 1329C395 1328 323 1328 304 1329C260 1332 227 1336 194 1341C183 1343 182 1346 188 1358C198 1378 215 1380 272 1368C295 1363 300 1363 322 1362C372 1360 437 1365 495 1374C576 1387 674 1414 753 1447C762 1450 773 1455 778 1456C783 1458 793 1462 800 1466C816 1473 816 1473 818 1470ZM1036 1466C1071 1451 1075 1449 1106 1438C1158 1418 1248 1391 1285 1385C1287 1384 1293 1383 1298 1382C1362 1368 1427 1362 1495 1362C1524 1362 1548 1363 1551 1366C1552 1366 1556 1367 1561 1368C1566 1369 1576 1371 1584 1372C1623 1381 1642 1375 1651 1354C1654 1345 1651 1342 1638 1341C1635 1340 1628 1339 1622 1338C1542 1325 1408 1325 1329 1338C1323 1339 1316 1340 1314 1340C1311 1340 1304 1341 1280 1346C1189 1363 1127 1384 1050 1422C1018 1437 1016 1440 1016 1459C1016 1474 1016 1474 1036 1466ZM819 1396C823 1391 821 1372 816 1366C809 1357 764 1335 708 1313C691 1307 653 1294 634 1289C611 1283 598 1280 589 1278C566 1273 560 1272 528 1266C523 1266 517 1265 514 1264C511 1264 502 1263 495 1262C488 1261 476 1260 470 1259C464 1258 454 1258 450 1257C388 1251 284 1253 227 1262C220 1263 213 1264 212 1264C200 1264 184 1269 184 1273C184 1300 215 1307 270 1295C300 1288 298 1288 353 1288C406 1289 412 1289 454 1294C485 1298 527 1305 550 1310C554 1311 562 1313 568 1314C579 1317 593 1320 624 1328C671 1341 751 1370 800 1391C813 1397 817 1398 819 1396ZM1036 1391C1089 1368 1156 1344 1222 1326C1225 1325 1231 1323 1234 1323C1240 1321 1274 1313 1281 1311C1284 1311 1293 1309 1301 1307C1346 1298 1384 1293 1435 1289C1472 1286 1533 1288 1554 1292C1589 1299 1593 1300 1603 1301C1630 1304 1649 1294 1652 1275C1653 1268 1635 1264 1585 1259C1579 1258 1570 1257 1565 1257C1495 1250 1393 1254 1312 1266C1306 1267 1298 1268 1296 1268C1292 1269 1289 1270 1272 1273C1221 1284 1189 1292 1148 1306C1115 1317 1094 1326 1059 1343C1018 1363 1016 1365 1016 1384C1016 1399 1017 1400 1036 1391ZM382 1222C387 1220 386 1218 359 1193C331 1167 329 1165 327 1154C325 1146 319 1152 386 1091C457 1026 490 995 492 993C493 991 493 966 493 875C493 771 493 759 495 758C496 756 507 756 606 756C734 756 720 757 735 744C741 738 755 724 767 714C779 702 795 687 803 680C812 672 824 661 830 654C837 648 854 632 870 618C885 603 900 589 903 587C912 578 892 562 1048 709C1067 727 1084 743 1085 744C1087 745 1098 746 1209 746C1324 746 1331 747 1333 748C1334 750 1335 756 1335 867C1335 942 1336 984 1336 985C1338 987 1357 1007 1435 1086C1473 1124 1499 1152 1501 1154C1506 1164 1502 1172 1479 1195C1450 1223 1450 1224 1500 1224C1558 1224 1582 1214 1612 1177C1627 1159 1634 1170 1558 1098C1543 1083 1519 1061 1506 1048C1492 1034 1467 1011 1451 995C1425 971 1421 966 1420 963C1419 960 1419 916 1419 817C1419 694 1419 675 1418 673C1417 672 1397 672 1275 672C1108 672 1127 674 1110 657C1103 649 1068 615 1033 581C998 547 963 512 955 504C937 487 937 486 946 480C1004 441 981 356 913 356C844 355 822 450 884 482C890 486 892 487 892 490C892 491 859 524 792 589C768 613 739 641 729 651C719 661 709 669 708 670C706 671 682 672 564 672C429 672 422 672 420 674C418 675 418 677 418 814C418 939 418 953 416 956C415 957 401 972 382 990C364 1007 341 1030 330 1040C320 1050 298 1072 281 1087C210 1155 212 1153 218 1164C239 1201 263 1216 308 1223C315 1224 379 1223 382 1222ZM912 1221C913 1217 913 1047 912 1044C907 1031 885 1019 842 1007C824 1001 809 995 801 991C794 987 792 988 789 999C788 1003 786 1010 785 1014C784 1018 781 1030 779 1039C776 1049 774 1058 773 1058C773 1059 773 1061 772 1063C772 1066 769 1076 766 1086C764 1095 761 1106 760 1109C760 1112 759 1117 758 1120C753 1134 754 1135 772 1142C822 1161 877 1192 898 1213C908 1223 911 1225 912 1221ZM939 1215C960 1195 994 1175 1039 1154C1093 1130 1088 1137 1079 1100C1076 1091 1072 1076 1070 1068C1060 1029 1055 1009 1053 1002C1049 987 1049 987 1034 994C1024 999 1006 1005 986 1010C960 1017 933 1033 929 1043C928 1047 927 1216 929 1219C930 1222 933 1221 939 1215ZM561 1211C564 1209 563 1208 545 1191C528 1176 524 1170 525 1164C526 1161 527 1160 559 1130C572 1120 590 1102 601 1092C613 1082 624 1071 627 1068C637 1060 636 1067 636 982C636 916 636 907 638 905C639 903 639 903 711 903C797 903 785 906 810 882C821 872 842 852 858 838C873 823 891 806 898 800C915 783 909 781 952 822C964 834 984 852 995 863C1006 873 1018 884 1020 886C1030 896 1019 895 1111 896C1176 896 1192 897 1193 898C1194 899 1195 915 1195 976C1195 1045 1196 1054 1197 1056C1198 1057 1221 1080 1248 1108C1275 1135 1299 1160 1301 1163C1310 1172 1308 1177 1291 1195C1274 1212 1274 1213 1299 1214C1336 1215 1355 1209 1375 1188C1390 1172 1392 1176 1353 1138C1309 1097 1264 1054 1260 1050C1251 1042 1252 1052 1251 945C1251 879 1251 849 1250 849C1249 848 1219 847 1153 847C1077 847 1057 846 1055 845C1054 844 1023 815 987 779C950 743 920 714 919 713C915 712 915 713 866 761C784 842 781 844 778 845C775 847 762 847 682 847C591 847 590 847 588 849C586 851 586 852 586 942C586 1048 589 1033 567 1054C516 1102 453 1163 452 1166C447 1176 475 1204 497 1210C512 1214 555 1215 561 1211ZM950 333C989 325 1020 298 1033 260C1038 247 1036 244 1026 251C955 293 863 244 856 158C855 143 850 145 836 165C782 244 855 352 950 333Z"/></symbol>
- <symbol id="i-whatsapp-logo" viewBox="0 0 256 256"><path d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></symbol>
- <symbol id="i-check-circle" viewBox="0 0 256 256"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></symbol>
- <symbol id="i-x-circle" viewBox="0 0 256 256"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></symbol>
- <symbol id="i-speaker-high" viewBox="0 0 256 256"><path d="M155.51,24.81a8,8,0,0,0-8.42.88L77.25,80H32A16,16,0,0,0,16,96v64a16,16,0,0,0,16,16H77.25l69.84,54.31A8,8,0,0,0,160,224V32A8,8,0,0,0,155.51,24.81ZM32,96H72v64H32ZM144,207.64,88,164.09V91.91l56-43.55Zm54-106.08a40,40,0,0,1,0,52.88,8,8,0,0,1-12-10.58,24,24,0,0,0,0-31.72,8,8,0,0,1,12-10.58ZM248,128a79.9,79.9,0,0,1-20.37,53.34,8,8,0,0,1-11.92-10.67,64,64,0,0,0,0-85.33,8,8,0,1,1,11.92-10.67A79.83,79.83,0,0,1,248,128Z"/></symbol>
- <symbol id="i-translate" viewBox="0 0 256 256"><path d="M247.15,212.42l-56-112a8,8,0,0,0-14.31,0l-21.71,43.43A88,88,0,0,1,108,126.93,103.65,103.65,0,0,0,135.69,64H160a8,8,0,0,0,0-16H104V32a8,8,0,0,0-16,0V48H32a8,8,0,0,0,0,16h87.63A87.76,87.76,0,0,1,96,116.35a87.74,87.74,0,0,1-19-31,8,8,0,1,0-15.08,5.34A103.63,103.63,0,0,0,84,127a87.55,87.55,0,0,1-52,17,8,8,0,0,0,0,16,103.46,103.46,0,0,0,64-22.08,104.18,104.18,0,0,0,51.44,21.31l-26.6,53.19a8,8,0,0,0,14.31,7.16L148.94,192h70.11l13.79,27.58A8,8,0,0,0,240,224a8,8,0,0,0,7.15-11.58ZM156.94,176,184,121.89,211.05,176Z"/></symbol>
- <symbol id="i-clock" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/></symbol>
- <symbol id="i-certificate" viewBox="0 0 256 256"><path d="M128,136a8,8,0,0,1-8,8H72a8,8,0,0,1,0-16h48A8,8,0,0,1,128,136Zm-8-40H72a8,8,0,0,0,0,16h48a8,8,0,0,0,0-16Zm112,65.47V224A8,8,0,0,1,220,231l-24-13.74L172,231A8,8,0,0,1,160,224V200H40a16,16,0,0,1-16-16V56A16,16,0,0,1,40,40H216a16,16,0,0,1,16,16V86.53a51.88,51.88,0,0,1,0,74.94ZM160,184V161.47A52,52,0,0,1,216,76V56H40V184Zm56-12a51.88,51.88,0,0,1-40,0v38.22l16-9.16a8,8,0,0,1,7.94,0l16,9.16Zm16-48a36,36,0,1,0-36,36A36,36,0,0,0,232,124Z"/></symbol>
- <symbol id="i-book-open-text" viewBox="0 0 256 256"><path d="M232,48H160a40,40,0,0,0-32,16A40,40,0,0,0,96,48H24a8,8,0,0,0-8,8V200a8,8,0,0,0,8,8H96a24,24,0,0,1,24,24,8,8,0,0,0,16,0,24,24,0,0,1,24-24h72a8,8,0,0,0,8-8V56A8,8,0,0,0,232,48ZM96,192H32V64H96a24,24,0,0,1,24,24V200A39.81,39.81,0,0,0,96,192Zm128,0H160a39.81,39.81,0,0,0-24,8V88a24,24,0,0,1,24-24h64ZM160,88h40a8,8,0,0,1,0,16H160a8,8,0,0,1,0-16Zm48,40a8,8,0,0,1-8,8H160a8,8,0,0,1,0-16h40A8,8,0,0,1,208,128Zm0,32a8,8,0,0,1-8,8H160a8,8,0,0,1,0-16h40A8,8,0,0,1,208,160Z"/></symbol>
- <symbol id="i-book-bookmark" viewBox="0 0 256 256"><path d="M208,24H72A32,32,0,0,0,40,56V224a8,8,0,0,0,8,8H192a8,8,0,0,0,0-16H56a16,16,0,0,1,16-16H208a8,8,0,0,0,8-8V32A8,8,0,0,0,208,24ZM120,40h48v72L148.79,97.6a8,8,0,0,0-9.6,0L120,112Zm80,144H72a31.82,31.82,0,0,0-16,4.29V56A16,16,0,0,1,72,40h32v88a8,8,0,0,0,12.8,6.4L144,114l27.21,20.4A8,8,0,0,0,176,136a8,8,0,0,0,8-8V40h16Z"/></symbol>
- <symbol id="i-chat-teardrop-text" viewBox="0 0 256 256"><path d="M172,112a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h68A8,8,0,0,1,172,112Zm-8,24H96a8,8,0,0,0,0,16h68a8,8,0,0,0,0-16Zm68-12A100.11,100.11,0,0,1,132,224H48a16,16,0,0,1-16-16V124a100,100,0,0,1,200,0Zm-16,0a84,84,0,0,0-168,0v84h84A84.09,84.09,0,0,0,216,124Z"/></symbol>
- <symbol id="i-mosque" viewBox="0 0 256 256"><path d="M224,128a23.84,23.84,0,0,0-8,1.38V128c0-41.78-31.07-62.46-53.76-77.56C148.16,41.06,136,33,136,24a8,8,0,0,0-16,0c0,9-12.16,17.06-26.24,26.44C71.07,65.54,40,86.22,40,128v1.38A24,24,0,0,0,8,152v56a8,8,0,0,0,8,8H80a8,8,0,0,0,8-8V176a8,8,0,0,1,16,0v32a8,8,0,0,0,8,8h32a8,8,0,0,0,8-8V176a8,8,0,0,1,16,0v32a8,8,0,0,0,8,8h64a8,8,0,0,0,8-8V152A24,24,0,0,0,224,128ZM102.63,63.76c9.67-6.44,19-12.68,25.37-20,6.34,7.35,15.7,13.59,25.37,20,20,13.32,42.48,28.29,46.11,56.24h-143C60.15,92.05,82.6,77.08,102.63,63.76ZM24,152a8,8,0,0,1,16,0v48H24Zm136,0a24,24,0,0,0-24,24v24H120V176a24,24,0,0,0-48,0v24H56V136H200v64H184V176A24,24,0,0,0,160,152Zm72,48H216V152a8,8,0,0,1,16,0Z"/></symbol>
- <symbol id="i-smiley" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216ZM80,108a12,12,0,1,1,12,12A12,12,0,0,1,80,108Zm96,0a12,12,0,1,1-12-12A12,12,0,0,1,176,108Zm-1.07,48c-10.29,17.79-27.4,28-46.93,28s-36.63-10.2-46.92-28a8,8,0,1,1,13.84-8c7.47,12.91,19.21,20,33.08,20s25.61-7.1,33.07-20a8,8,0,0,1,13.86,8Z"/></symbol>
- <symbol id="i-arrow-right" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></symbol>
- <symbol id="i-envelope-simple" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></symbol>
- <symbol id="i-users-three" viewBox="0 0 256 256"><path d="M244.8,150.4a8,8,0,0,1-11.2-1.6A51.6,51.6,0,0,0,192,128a8,8,0,0,1-7.37-4.89,8,8,0,0,1,0-6.22A8,8,0,0,1,192,112a24,24,0,1,0-23.24-30,8,8,0,1,1-15.5-4A40,40,0,1,1,219,117.51a67.94,67.94,0,0,1,27.43,21.68A8,8,0,0,1,244.8,150.4ZM190.92,212a8,8,0,1,1-13.84,8,57,57,0,0,0-98.16,0,8,8,0,1,1-13.84-8,72.06,72.06,0,0,1,33.74-29.92,48,48,0,1,1,58.36,0A72.06,72.06,0,0,1,190.92,212ZM128,176a32,32,0,1,0-32-32A32,32,0,0,0,128,176ZM72,120a8,8,0,0,0-8-8A24,24,0,1,1,87.24,82a8,8,0,1,0,15.5-4A40,40,0,1,0,37,117.51,67.94,67.94,0,0,0,9.6,139.19a8,8,0,1,0,12.8,9.61A51.6,51.6,0,0,1,64,128,8,8,0,0,0,72,120Z"/></symbol>
- <symbol id="orn" viewBox="0 0 150 20"><g fill="none" stroke-width="1.4"><path d="M0 10h58M92 10h58" stroke="#2C7873" stroke-opacity=".7"/><rect x="68" y="3" width="14" height="14" stroke="#263C4A"/><rect x="68" y="3" width="14" height="14" stroke="#263C4A" transform="rotate(45 75 10)"/><path d="M50 10l4-4 4 4-4 4zM92 10l4-4 4 4-4 4z" fill="#2C7873" stroke="none"/></g></symbol>
- <symbol id="orn-l" viewBox="0 0 150 20"><g fill="none" stroke-width="1.4"><path d="M0 10h58M92 10h58" stroke="#8CC9C2" stroke-opacity=".7"/><rect x="68" y="3" width="14" height="14" stroke="#FDF6F0"/><rect x="68" y="3" width="14" height="14" stroke="#FDF6F0" transform="rotate(45 75 10)"/><path d="M50 10l4-4 4 4-4 4zM92 10l4-4 4 4-4 4z" fill="#8CC9C2" stroke="none"/></g></symbol>
-</defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="logo"><path fill-rule="evenodd" d="M1461 2345C1482 2341 1497 2330 1509 2311C1518 2296 1522 2287 1539 2236C1542 2227 1547 2214 1550 2205C1553 2196 1561 2174 1568 2155C1574 2136 1581 2118 1582 2115C1587 2101 1586 2101 1558 2101C1532 2102 1537 2095 1517 2154C1508 2181 1500 2205 1499 2206C1497 2209 1495 2204 1482 2166C1463 2108 1461 2105 1459 2103C1454 2098 1405 2101 1405 2105C1405 2106 1425 2158 1439 2194C1442 2201 1445 2210 1446 2212C1448 2219 1463 2257 1467 2267C1474 2286 1463 2299 1437 2303C1422 2304 1423 2303 1423 2326C1423 2343 1424 2344 1425 2346C1429 2348 1449 2347 1461 2345ZM1649 2345C1679 2340 1698 2320 1713 2278C1715 2273 1718 2263 1721 2256C1723 2249 1728 2235 1732 2224C1735 2214 1739 2203 1740 2200C1741 2197 1746 2183 1750 2170C1778 2093 1778 2101 1747 2101C1720 2101 1725 2094 1705 2155C1688 2206 1687 2210 1684 2206C1683 2205 1675 2182 1666 2155C1646 2094 1652 2101 1621 2101C1589 2101 1591 2100 1598 2118C1608 2144 1611 2153 1622 2180C1626 2191 1631 2205 1633 2211C1636 2217 1642 2234 1648 2249C1659 2277 1659 2279 1655 2286C1649 2296 1639 2302 1624 2303C1611 2304 1611 2304 1611 2326C1612 2349 1615 2351 1649 2345ZM299 2326C302 2323 303 2321 327 2250C336 2222 339 2214 341 2212C345 2209 606 2209 609 2213C610 2214 619 2238 628 2267C647 2325 647 2325 651 2327C654 2328 809 2328 812 2327C815 2325 815 2324 806 2299C801 2287 793 2264 788 2248C783 2233 774 2210 770 2198C766 2185 758 2165 754 2153C748 2134 742 2117 732 2091C731 2087 726 2074 722 2062C718 2049 711 2029 707 2018C702 2006 696 1988 692 1976C688 1966 683 1952 681 1947C680 1942 675 1930 672 1920C669 1910 664 1898 662 1892C660 1885 656 1873 652 1864C649 1856 644 1840 640 1830C637 1820 632 1805 629 1798C626 1791 621 1776 617 1764C613 1754 608 1738 605 1730C602 1723 598 1711 596 1704C579 1656 576 1647 573 1645C570 1642 388 1642 384 1645C383 1646 380 1654 377 1662C374 1670 371 1679 369 1683C367 1690 350 1737 344 1755C342 1761 337 1774 334 1783C327 1802 316 1835 307 1859C296 1891 288 1914 283 1926C281 1932 277 1945 273 1954C262 1985 256 2004 250 2020C247 2029 240 2047 236 2060C232 2072 224 2092 220 2104C212 2128 202 2155 193 2181C190 2190 186 2200 185 2204C184 2207 179 2220 174 2234C170 2247 164 2264 161 2272C142 2324 142 2323 145 2326C148 2329 296 2329 299 2326ZM988 2326C991 2324 991 1247 988 1244C986 1241 855 1241 852 1244C849 1247 849 2324 852 2326C854 2328 862 2328 920 2328C978 2328 986 2328 988 2326ZM1902 2285C1929 2278 1961 2253 1955 2244C1953 2241 1925 2224 1923 2224C1922 2224 1918 2227 1914 2230C1886 2256 1843 2250 1828 2219C1822 2207 1817 2208 1894 2208C1974 2208 1965 2210 1964 2189C1964 2135 1927 2098 1873 2098C1754 2098 1737 2264 1854 2287C1862 2289 1893 2287 1902 2285ZM1306 2285C1314 2284 1326 2279 1332 2276C1337 2273 1340 2274 1341 2278C1342 2284 1343 2284 1366 2284C1395 2284 1391 2297 1391 2193C1391 2087 1395 2101 1366 2101C1344 2101 1343 2101 1341 2107C1339 2113 1338 2113 1328 2108C1273 2083 1207 2117 1196 2176C1185 2242 1239 2295 1306 2285ZM2103 2285C2167 2274 2199 2197 2163 2142C2137 2103 2085 2088 2044 2108C2031 2115 2032 2116 2032 2077C2032 2036 2035 2040 2007 2040C1978 2040 1982 2021 1982 2162C1982 2303 1978 2284 2007 2284C2029 2284 2030 2284 2032 2279C2033 2274 2035 2273 2042 2277C2057 2285 2081 2288 2103 2285ZM1144 2282C1146 2280 1146 2279 1146 2188C1146 2105 1146 2095 1148 2094C1148 2093 1149 2092 1149 2092C1149 2092 1164 2091 1183 2091C1224 2090 1219 2094 1219 2065C1219 2036 1234 2040 1118 2040C1002 2040 1017 2036 1017 2065C1017 2094 1012 2090 1053 2091C1085 2091 1087 2092 1089 2093C1090 2095 1090 2110 1090 2188C1090 2299 1086 2284 1118 2284C1141 2284 1142 2284 1144 2282ZM1280 2241C1236 2230 1231 2168 1272 2148C1299 2136 1334 2153 1340 2182C1349 2218 1316 2250 1280 2241ZM2070 2241C2017 2229 2019 2156 2072 2145C2107 2138 2136 2170 2128 2206C2122 2231 2095 2248 2070 2241ZM1829 2169C1827 2167 1828 2164 1832 2158C1849 2132 1892 2132 1909 2158C1913 2164 1914 2167 1912 2169C1909 2172 1832 2172 1829 2169ZM392 2072C385 2071 385 2074 416 1981C471 1813 471 1814 474 1813C476 1813 479 1819 490 1854C492 1858 508 1909 527 1965C560 2065 562 2070 558 2072C557 2072 398 2073 392 2072ZM1461 1961C1474 1959 1484 1955 1494 1950C1504 1945 1506 1945 1506 1953C1506 1960 1507 1960 1539 1960C1567 1960 1568 1960 1570 1958C1573 1955 1573 1722 1570 1719C1568 1718 1562 1718 1539 1718C1506 1718 1506 1718 1506 1726C1506 1734 1504 1735 1492 1729C1418 1691 1328 1737 1315 1818C1301 1906 1372 1977 1461 1961ZM1123 1958C1125 1957 1125 1957 1125 1895C1125 1815 1122 1819 1153 1857C1164 1872 1177 1888 1181 1893C1185 1898 1198 1915 1210 1930C1238 1964 1228 1960 1280 1960C1335 1960 1332 1963 1310 1936C1304 1928 1292 1914 1284 1904C1277 1895 1261 1876 1249 1862C1199 1800 1199 1800 1200 1797C1200 1796 1207 1786 1215 1776C1223 1766 1236 1750 1244 1740C1252 1730 1260 1719 1263 1716C1266 1712 1276 1699 1286 1686C1296 1674 1308 1659 1312 1654C1323 1640 1324 1638 1319 1637C1314 1635 1246 1636 1242 1637C1238 1639 1237 1640 1161 1740C1129 1782 1129 1782 1126 1779C1125 1778 1125 1761 1125 1709C1125 1651 1125 1640 1124 1638C1121 1635 1056 1635 1053 1638C1051 1642 1051 1956 1054 1958C1056 1961 1119 1961 1123 1958ZM1666 1959C1668 1956 1669 1641 1666 1638C1662 1635 1606 1635 1603 1639C1600 1642 1600 1956 1603 1958C1606 1961 1663 1961 1666 1959ZM1757 1958C1760 1956 1760 1724 1757 1720C1755 1717 1698 1717 1695 1720C1692 1722 1692 1955 1695 1958C1697 1961 1754 1961 1757 1958ZM1849 1958C1851 1957 1851 1949 1851 1884C1852 1805 1851 1807 1860 1795C1877 1770 1916 1767 1932 1790C1940 1802 1939 1798 1940 1882C1940 1955 1941 1957 1942 1959C1946 1961 2000 1961 2003 1958C2005 1956 2005 1955 2005 1889C2005 1816 2005 1813 2011 1800C2016 1790 2028 1779 2038 1777C2066 1770 2084 1779 2092 1803C2094 1809 2094 1811 2095 1883C2095 1955 2096 1957 2097 1959C2101 1961 2157 1961 2159 1958C2162 1953 2160 1793 2157 1781C2138 1711 2054 1690 1992 1741C1987 1745 1985 1744 1976 1736C1948 1709 1900 1706 1865 1729C1852 1738 1850 1738 1850 1727C1850 1718 1851 1718 1817 1718C1788 1718 1788 1718 1787 1720C1784 1724 1784 1955 1787 1958C1789 1961 1847 1961 1849 1958ZM1430 1904C1388 1899 1364 1846 1386 1808C1423 1743 1523 1784 1504 1857C1496 1889 1466 1908 1430 1904ZM1757 1695C1760 1692 1760 1642 1758 1638C1756 1637 1755 1636 1726 1636C1689 1636 1693 1633 1693 1667C1693 1701 1689 1697 1726 1697C1754 1697 1755 1697 1757 1695ZM819 1560C819 1559 819 1549 819 1540C818 1519 819 1520 808 1516C804 1515 796 1511 790 1507C757 1489 707 1471 650 1455C644 1453 636 1451 632 1450C606 1443 559 1432 528 1426C475 1416 464 1416 359 1416C313 1417 269 1417 261 1418C253 1418 239 1419 230 1420C184 1423 182 1424 190 1446C198 1465 197 1464 213 1462C229 1459 249 1456 252 1456C255 1456 261 1455 266 1454C305 1449 400 1448 449 1454C456 1454 467 1456 472 1456C507 1459 578 1473 617 1485C623 1486 633 1489 639 1491C687 1505 768 1538 806 1560C814 1565 818 1565 819 1560ZM1034 1558C1056 1546 1099 1526 1123 1517C1130 1514 1138 1511 1139 1511C1148 1507 1194 1491 1204 1489C1207 1488 1215 1486 1221 1484C1227 1482 1237 1480 1242 1478C1248 1477 1256 1475 1260 1474C1264 1473 1272 1471 1278 1470C1285 1469 1292 1467 1296 1466C1304 1465 1319 1462 1348 1458C1411 1449 1520 1447 1566 1454C1570 1455 1577 1455 1584 1456C1594 1457 1601 1458 1622 1462C1639 1464 1638 1465 1646 1446C1654 1425 1651 1423 1615 1421C1556 1417 1558 1417 1464 1417C1365 1416 1363 1417 1332 1422C1325 1423 1315 1425 1308 1426C1283 1430 1240 1440 1204 1450C1134 1469 1077 1490 1044 1509C1039 1512 1031 1515 1027 1517C1016 1521 1017 1521 1017 1543C1017 1568 1017 1567 1034 1558ZM818 1470C821 1467 821 1451 819 1445C815 1436 802 1428 753 1406C709 1386 625 1359 587 1352C585 1352 574 1350 564 1348C514 1338 474 1333 414 1329C395 1328 323 1328 304 1329C260 1332 227 1336 194 1341C183 1343 182 1346 188 1358C198 1378 215 1380 272 1368C295 1363 300 1363 322 1362C372 1360 437 1365 495 1374C576 1387 674 1414 753 1447C762 1450 773 1455 778 1456C783 1458 793 1462 800 1466C816 1473 816 1473 818 1470ZM1036 1466C1071 1451 1075 1449 1106 1438C1158 1418 1248 1391 1285 1385C1287 1384 1293 1383 1298 1382C1362 1368 1427 1362 1495 1362C1524 1362 1548 1363 1551 1366C1552 1366 1556 1367 1561 1368C1566 1369 1576 1371 1584 1372C1623 1381 1642 1375 1651 1354C1654 1345 1651 1342 1638 1341C1635 1340 1628 1339 1622 1338C1542 1325 1408 1325 1329 1338C1323 1339 1316 1340 1314 1340C1311 1340 1304 1341 1280 1346C1189 1363 1127 1384 1050 1422C1018 1437 1016 1440 1016 1459C1016 1474 1016 1474 1036 1466ZM819 1396C823 1391 821 1372 816 1366C809 1357 764 1335 708 1313C691 1307 653 1294 634 1289C611 1283 598 1280 589 1278C566 1273 560 1272 528 1266C523 1266 517 1265 514 1264C511 1264 502 1263 495 1262C488 1261 476 1260 470 1259C464 1258 454 1258 450 1257C388 1251 284 1253 227 1262C220 1263 213 1264 212 1264C200 1264 184 1269 184 1273C184 1300 215 1307 270 1295C300 1288 298 1288 353 1288C406 1289 412 1289 454 1294C485 1298 527 1305 550 1310C554 1311 562 1313 568 1314C579 1317 593 1320 624 1328C671 1341 751 1370 800 1391C813 1397 817 1398 819 1396ZM1036 1391C1089 1368 1156 1344 1222 1326C1225 1325 1231 1323 1234 1323C1240 1321 1274 1313 1281 1311C1284 1311 1293 1309 1301 1307C1346 1298 1384 1293 1435 1289C1472 1286 1533 1288 1554 1292C1589 1299 1593 1300 1603 1301C1630 1304 1649 1294 1652 1275C1653 1268 1635 1264 1585 1259C1579 1258 1570 1257 1565 1257C1495 1250 1393 1254 1312 1266C1306 1267 1298 1268 1296 1268C1292 1269 1289 1270 1272 1273C1221 1284 1189 1292 1148 1306C1115 1317 1094 1326 1059 1343C1018 1363 1016 1365 1016 1384C1016 1399 1017 1400 1036 1391ZM382 1222C387 1220 386 1218 359 1193C331 1167 329 1165 327 1154C325 1146 319 1152 386 1091C457 1026 490 995 492 993C493 991 493 966 493 875C493 771 493 759 495 758C496 756 507 756 606 756C734 756 720 757 735 744C741 738 755 724 767 714C779 702 795 687 803 680C812 672 824 661 830 654C837 648 854 632 870 618C885 603 900 589 903 587C912 578 892 562 1048 709C1067 727 1084 743 1085 744C1087 745 1098 746 1209 746C1324 746 1331 747 1333 748C1334 750 1335 756 1335 867C1335 942 1336 984 1336 985C1338 987 1357 1007 1435 1086C1473 1124 1499 1152 1501 1154C1506 1164 1502 1172 1479 1195C1450 1223 1450 1224 1500 1224C1558 1224 1582 1214 1612 1177C1627 1159 1634 1170 1558 1098C1543 1083 1519 1061 1506 1048C1492 1034 1467 1011 1451 995C1425 971 1421 966 1420 963C1419 960 1419 916 1419 817C1419 694 1419 675 1418 673C1417 672 1397 672 1275 672C1108 672 1127 674 1110 657C1103 649 1068 615 1033 581C998 547 963 512 955 504C937 487 937 486 946 480C1004 441 981 356 913 356C844 355 822 450 884 482C890 486 892 487 892 490C892 491 859 524 792 589C768 613 739 641 729 651C719 661 709 669 708 670C706 671 682 672 564 672C429 672 422 672 420 674C418 675 418 677 418 814C418 939 418 953 416 956C415 957 401 972 382 990C364 1007 341 1030 330 1040C320 1050 298 1072 281 1087C210 1155 212 1153 218 1164C239 1201 263 1216 308 1223C315 1224 379 1223 382 1222ZM912 1221C913 1217 913 1047 912 1044C907 1031 885 1019 842 1007C824 1001 809 995 801 991C794 987 792 988 789 999C788 1003 786 1010 785 1014C784 1018 781 1030 779 1039C776 1049 774 1058 773 1058C773 1059 773 1061 772 1063C772 1066 769 1076 766 1086C764 1095 761 1106 760 1109C760 1112 759 1117 758 1120C753 1134 754 1135 772 1142C822 1161 877 1192 898 1213C908 1223 911 1225 912 1221ZM939 1215C960 1195 994 1175 1039 1154C1093 1130 1088 1137 1079 1100C1076 1091 1072 1076 1070 1068C1060 1029 1055 1009 1053 1002C1049 987 1049 987 1034 994C1024 999 1006 1005 986 1010C960 1017 933 1033 929 1043C928 1047 927 1216 929 1219C930 1222 933 1221 939 1215ZM561 1211C564 1209 563 1208 545 1191C528 1176 524 1170 525 1164C526 1161 527 1160 559 1130C572 1120 590 1102 601 1092C613 1082 624 1071 627 1068C637 1060 636 1067 636 982C636 916 636 907 638 905C639 903 639 903 711 903C797 903 785 906 810 882C821 872 842 852 858 838C873 823 891 806 898 800C915 783 909 781 952 822C964 834 984 852 995 863C1006 873 1018 884 1020 886C1030 896 1019 895 1111 896C1176 896 1192 897 1193 898C1194 899 1195 915 1195 976C1195 1045 1196 1054 1197 1056C1198 1057 1221 1080 1248 1108C1275 1135 1299 1160 1301 1163C1310 1172 1308 1177 1291 1195C1274 1212 1274 1213 1299 1214C1336 1215 1355 1209 1375 1188C1390 1172 1392 1176 1353 1138C1309 1097 1264 1054 1260 1050C1251 1042 1252 1052 1251 945C1251 879 1251 849 1250 849C1249 848 1219 847 1153 847C1077 847 1057 846 1055 845C1054 844 1023 815 987 779C950 743 920 714 919 713C915 712 915 713 866 761C784 842 781 844 778 845C775 847 762 847 682 847C591 847 590 847 588 849C586 851 586 852 586 942C586 1048 589 1033 567 1054C516 1102 453 1163 452 1166C447 1176 475 1204 497 1210C512 1214 555 1215 561 1211ZM950 333C989 325 1020 298 1033 260C1038 247 1036 244 1026 251C955 293 863 244 856 158C855 143 850 145 836 165C782 244 855 352 950 333Z"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3z"/></symbol>
+ </defs>
+</svg>
 
-<header class="nav" id="nav">
- <div class="pill">
-  <a class="brand" href="#top" aria-label="Al Kalim Altayyeb Academy, home"><svg viewBox="130 130 1540 1450" aria-hidden="true"><use href="#logo"/></svg><span class="bn title-3"><span class="en">Al Kalim Altayyeb</span><span class="ar">الكَلِم الطيّب</span></span></a>
-  <ul class="links">
-   <li><a class="title-4" href="#about"><span class="en">About</span><span class="ar">من نحن</span></a></li>
-   <li><a class="title-4" href="#programs"><span class="en">Programs</span><span class="ar">البرامج</span></a></li>
-   <li><a class="title-4" href="#how"><span class="en">How it works</span><span class="ar">كيف نبدأ</span></a></li>
-   <li><a class="title-4" href="#pricing"><span class="en">Pricing</span><span class="ar">الأسعار</span></a></li>
-   <li><a class="title-4" href="#faq"><span class="en">FAQ</span><span class="ar">الأسئلة</span></a></li>
+<div class="frieze" aria-hidden="true"></div>
+<header class="nav" id="top">
+ <div class="wrap">
+  <a class="brand" href="#top" aria-label="Al Kalim Altayyeb Academy">
+   <svg viewBox="130 130 1540 1450" aria-hidden="true"><use href="#logo"/></svg>
+   <span><span class="en">Al Kalim Altayyeb</span><span class="ar">أكاديمية الكَلِم الطيّب</span><small><span class="en">Online Quran &amp; Arabic Academy</span><span class="ar">لتعليم القرآن والعربية أونلاين</span></small></span>
+  </a>
+  <ul class="links" id="links">
+   <li><a href="#about"><span class="en">About</span><span class="ar">من نحن</span></a></li>
+   <li><a href="#courses"><span class="en">Courses</span><span class="ar">الدورات</span></a></li>
+   <li><a href="#how"><span class="en">How it works</span><span class="ar">كيف نبدأ</span></a></li>
+   <li><a href="#pricing"><span class="en">Pricing</span><span class="ar">الأسعار</span></a></li>
+   <li><a href="#faq"><span class="en">FAQ</span><span class="ar">الأسئلة</span></a></li>
+   <li><a href="#contact"><span class="en">Contact</span><span class="ar">تواصل</span></a></li>
   </ul>
-  <button class="lang button-sm" id="langBtn" type="button"><span class="en" lang="ar">العربية</span><span class="ar" lang="en">English</span></button>
-  <a class="btn primary button-sm" data-wa href="https://wa.me/201044263925?text=Hello%2C%20I%27d%20like%20to%20book%20a%20free%20trial%20class%20at%20Al%20Kalim%20Altayyeb%20Academy."><svg class="ico" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg><span class="l"><span class="en">Free trial</span><span class="ar">حصة مجانية</span></span><span class="en" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Book a free trial on WhatsApp</span></a>
-  <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="panel"><i></i><i></i><i></i></button>
+  <div class="tools">
+   <button class="lang" id="langBtn" type="button" aria-label="Switch language"><span class="en">العربية</span><span class="ar">English</span></button>
+   <a class="btn primary" href="#contact"><span class="en">Free Trial</span><span class="ar">حصة مجانية</span></a>
+   <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
  </div>
 </header>
-<div class="panel" id="panel">
- <a class="pl heading-5" href="#about"><span class="en">About</span><span class="ar">من نحن</span></a>
- <a class="pl heading-5" href="#programs"><span class="en">Programs</span><span class="ar">البرامج</span></a>
- <a class="pl heading-5" href="#how"><span class="en">How it works</span><span class="ar">كيف نبدأ</span></a>
- <a class="pl heading-5" href="#pricing"><span class="en">Pricing</span><span class="ar">الأسعار</span></a>
- <a class="pl heading-5" href="#faq"><span class="en">FAQ</span><span class="ar">الأسئلة</span></a>
- <a class="btn primary big button-md" data-wa href="https://wa.me/201044263925?text=Hello%2C%20I%27d%20like%20to%20book%20a%20free%20trial%20class%20at%20Al%20Kalim%20Altayyeb%20Academy."><svg class="ico" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg><span class="en">Book a free trial on WhatsApp</span><span class="ar">احجز حصة مجانية على واتساب</span></a>
-</div>
 
-<main id="main">
-<section class="hero" id="top">
+<main>
+<!-- HERO -->
+<section class="hero">
  <div class="wrap">
   <div>
-   <span class="caption-1"><span class="en">Online Quran and Arabic academy</span><span class="ar">أكاديمية أونلاين للقرآن واللغة العربية</span></span>
-   <h1 class="heading-1"><span class="en">Learn to read the Quran correctly,<br>explained in English.</span><span class="ar">تعلّم قراءة القرآن قراءة صحيحة،<br>بشرح واضح بالإنجليزية.</span></h1>
-   <p class="sub title-2"><span class="en">Live private classes online for children and adults who don't speak Arabic. Quran, Tajweed, memorization, Arabic and Islamic Studies, at times that suit your time zone.</span><span class="ar">حصص خاصة مباشرة أونلاين للأطفال والكبار من غير الناطقين بالعربية: القرآن والتجويد والحفظ واللغة العربية والدراسات الإسلامية، في مواعيد تناسب توقيت بلدك.</span></p>
-   <div class="cta-row">
-    <a class="btn primary big button-md" data-wa href="https://wa.me/201044263925?text=Hello%2C%20I%27d%20like%20to%20book%20a%20free%20trial%20class%20at%20Al%20Kalim%20Altayyeb%20Academy."><svg class="ico" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg><span class="en">Book a free trial on WhatsApp</span><span class="ar">احجز حصة مجانية على واتساب</span></a>
+   <span class="kicker"><span class="en">Live one-to-one classes online</span><span class="ar">حصص مباشرة فردية أونلاين</span></span>
+   <h1><span class="en">Learn the Quran and Arabic with a patient teacher, from anywhere.</span><span class="ar">تعلّم القرآن واللغة العربية مع معلّم صبور، من أي مكان في العالم.</span></h1>
+   <p class="lead"><span class="en">Quran, Tajweed, Arabic and Islamic Studies for non-Arabic speakers — for children and adults, explained in English, at times that suit your time zone.</span><span class="ar">القرآن والتجويد واللغة العربية والدراسات الإسلامية لغير الناطقين بالعربية — للأطفال والكبار، بشرح باللغة الإنجليزية، وفي مواعيد تناسب توقيت بلدك.</span></p>
+   <div class="ctas">
+    <a class="btn primary" href="#contact"><span class="en">Book a Free Trial</span><span class="ar">احجز حصة تجريبية مجانية</span></a>
+    <a class="btn wa" href="https://wa.me/201044263925"><svg aria-hidden="true"><use href="#wa"/></svg><span class="en">Chat on WhatsApp</span><span class="ar">تواصل عبر واتساب</span></a>
    </div>
-   <ul class="proof body-4">
-    <li><svg class="ico" aria-hidden="true"><use href="#i-check-circle"/></svg><span class="en">Free trial class</span><span class="ar">حصة تجريبية مجانية</span></li>
-    <li><svg class="ico" aria-hidden="true"><use href="#i-check-circle"/></svg><span class="en">Plans from $40 a month</span><span class="ar">باقات تبدأ من 40$ شهريًا</span></li>
-    <li><svg class="ico" aria-hidden="true"><use href="#i-check-circle"/></svg><span class="en">Completion certificates</span><span class="ar">شهادات إتمام</span></li>
+   <ul class="facts">
+    <li><span class="en">1-on-1 live lessons</span><span class="ar">حصص فردية مباشرة</span></li>
+    <li><span class="en">Kids &amp; adults</span><span class="ar">للأطفال والكبار</span></li>
+    <li><span class="en">Flexible schedule</span><span class="ar">مواعيد مرنة</span></li>
+    <li><span class="en">Completion certificates</span><span class="ar">شهادات إتمام</span></li>
    </ul>
   </div>
-  <div class="arch" role="img" aria-label="The academy emblem inside an arch, with a live Tajweed class card">
-   <svg viewBox="0 0 400 460" aria-hidden="true">
+  <div class="arch" aria-hidden="true">
+   <svg class="frame" viewBox="0 0 400 460">
     <defs>
-     <pattern id="star" width="40" height="40" patternUnits="userSpaceOnUse"><g fill="none" stroke="#FDF6F0" stroke-opacity=".14" stroke-width="1.2"><rect x="10" y="10" width="20" height="20"/><rect x="10" y="10" width="20" height="20" transform="rotate(45 20 20)"/></g></pattern>
+     <pattern id="star" width="40" height="40" patternUnits="userSpaceOnUse"><g fill="none" stroke="#FDF6F0" stroke-opacity=".13" stroke-width="1.2"><rect x="10" y="10" width="20" height="20"/><rect x="10" y="10" width="20" height="20" transform="rotate(45 20 20)"/></g></pattern>
+     <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A5566"/><stop offset="1" stop-color="#1B2D38"/></linearGradient>
      <clipPath id="ac"><path d="M30 460V194C30 100 110 32 200 18c90 14 170 82 170 176v266z"/></clipPath>
     </defs>
     <path d="M12 460V192C12 92 98 16 200 2c102 14 188 90 188 190v268z" fill="#E9DCCD"/>
-    <g clip-path="url(#ac)"><rect width="400" height="460" fill="#263C4A"/><rect width="400" height="460" fill="url(#star)"/><circle cx="200" cy="190" r="118" fill="#FDF6F0" fill-opacity=".05"/></g>
+    <g clip-path="url(#ac)">
+     <rect width="400" height="460" fill="url(#glow)"/>
+     <rect width="400" height="460" fill="url(#star)"/>
+     <circle cx="200" cy="200" r="120" fill="#FDF6F0" fill-opacity=".05"/>
+     <circle cx="200" cy="200" r="88" fill="#FDF6F0" fill-opacity=".06"/>
+    </g>
     <path d="M30 460V194C30 100 110 32 200 18c90 14 170 82 170 176v266" fill="none" stroke="#C9B8A4" stroke-width="2"/>
     <svg x="100" y="80" width="200" height="210" viewBox="130 130 1540 1450"><use href="#logo" fill="#FDF6F0"/></svg>
    </svg>
-   <div class="live" aria-hidden="true">
-    <div class="row title-4"><span class="dot"></span><span class="en">Live class · Tajweed</span><span class="ar">حصة مباشرة · تجويد</span></div>
+   <div class="live">
+    <div class="row"><span class="dot"></span><b><span class="en">Live now · Tajweed</span><span class="ar">مباشر الآن · تجويد</span></b></div>
+    <div class="who"><span class="av" style="background:#263C4A">A</span><span class="av" style="background:#2C7873">S</span></div>
     <div class="ayah">وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا</div>
     <div class="bar"><i></i></div>
-    <small class="caption-5"><span class="en">Lesson progress</span><span class="ar">تقدّم الحصة</span></small>
+    <small><span class="en">Lesson progress</span><span class="ar">تقدّم الحصة</span></small>
    </div>
   </div>
  </div>
 </section>
 
+<!-- ABOUT -->
 <section class="band paper" id="about">
- <div class="wrap">
-  <div class="head" data-reveal>
-   <span class="caption-1"><span class="en">About the academy</span><span class="ar">عن الأكاديمية</span></span>
-   <h2 class="heading-2"><span class="en">Quran learning that fits your family's week.</span><span class="ar">تعلّم القرآن بما يناسب أسبوع أسرتك.</span></h2>
-   <svg class="orn" viewBox="0 0 150 20" aria-hidden="true"><use href="#orn"/></svg>
+ <div class="wrap about">
+  <div class="text">
+   <span class="kicker"><span class="en">About the academy</span><span class="ar">عن الأكاديمية</span></span>
+   <h2><span class="en">A gentle path to the words of Allah.</span><span class="ar">طريق هادئ نحو كلام الله.</span></h2>
+   <p style="margin-top:20px"><span class="en">Al Kalim Altayyeb Academy is an online academy teaching the Holy Quran, Tajweed, the Arabic language and Islamic Studies to Muslims around the world who don't speak Arabic. Every class is live, one-to-one, and shaped around the student's age, level and goals.</span><span class="ar">أكاديمية الكَلِم الطيّب أكاديمية أونلاين تُعلّم القرآن الكريم والتجويد واللغة العربية والدراسات الإسلامية للمسلمين حول العالم من غير الناطقين بالعربية. كل حصة مباشرة وفردية، ومصممة حسب عمر الطالب ومستواه وأهدافه.</span></p>
+   <p><span class="en">We believe learning the Quran should feel warm and encouraging — for a five-year-old taking their first letters, and for an adult reading the Mushaf for the first time.</span><span class="ar">نؤمن أن تعلّم القرآن يجب أن يكون تجربة دافئة ومشجّعة — لطفل في الخامسة يتعلم حروفه الأولى، ولكبير يقرأ المصحف لأول مرة.</span></p>
+   <div class="vision"><strong><span class="en">Our vision</span><span class="ar">رؤيتنا</span></strong><span class="en">That every Muslim family, wherever they live, can read the Quran correctly, understand its language, and live by its values.</span><span class="ar">أن تتمكن كل أسرة مسلمة، أينما كانت، من قراءة القرآن قراءة صحيحة، وفهم لغته، والعيش بقيمه.</span></div>
   </div>
-  <p class="about-text body-3" data-reveal><span class="en">Al Kalim Altayyeb Academy teaches the Holy Quran, Tajweed, Arabic and Islamic Studies online to Muslims around the world who don't speak Arabic. Every class is live and private, shaped around the student's age, level and goals.</span><span class="ar">أكاديمية الكَلِم الطيّب تُعلّم القرآن الكريم والتجويد واللغة العربية والدراسات الإسلامية أونلاين للمسلمين حول العالم من غير الناطقين بالعربية. كل حصة مباشرة وخاصة، ومصممة حسب عمر الطالب ومستواه وأهدافه.</span></p>
-  <div class="ps">
-   <div class="ps-card" data-reveal>
-    <h3 class="heading-6"><span class="en">The usual struggle</span><span class="ar">الصعوبة المعتادة</span></h3>
-    <ul class="body-3">
-     <li><svg class="ico" aria-hidden="true"><use href="#i-x-circle"/></svg><span><span class="en">The nearest class is far away, and its timing clashes with school and work.</span><span class="ar">أقرب حلقة بعيدة، ومواعيدها تتعارض مع المدرسة والعمل.</span></span></li>
-     <li><svg class="ico" aria-hidden="true"><use href="#i-x-circle"/></svg><span><span class="en">The teacher explains in Arabic, so the rules never fully make sense.</span><span class="ar">الشرح بالعربية، فلا تتضح القواعد تمامًا.</span></span></li>
-     <li><svg class="ico" aria-hidden="true"><use href="#i-x-circle"/></svg><span><span class="en">Parents can't tell how much their child has really learned.</span><span class="ar">لا يعرف الوالدان كم تعلّم ابنهما فعلًا.</span></span></li>
-    </ul>
-   </div>
-   <div class="ps-card good" data-reveal>
-    <h3 class="heading-6"><span class="en">With Al Kalim Altayyeb</span><span class="ar">مع الكَلِم الطيّب</span></h3>
-    <ul class="body-3">
-     <li><svg class="ico" aria-hidden="true"><use href="#i-check-circle"/></svg><span><span class="en">Live classes at home, scheduled in your own time zone.</span><span class="ar">حصص مباشرة من البيت، بمواعيد حسب توقيت بلدك.</span></span></li>
-     <li><svg class="ico" aria-hidden="true"><use href="#i-check-circle"/></svg><span><span class="en">Every rule explained clearly in English, with the meaning of what you read.</span><span class="ar">كل قاعدة تُشرح بوضوح بالإنجليزية، مع معنى ما تقرؤه.</span></span></li>
-     <li><svg class="ico" aria-hidden="true"><use href="#i-check-circle"/></svg><span><span class="en">One teacher for one student, and regular updates for parents.</span><span class="ar">معلّم واحد لطالب واحد، ومتابعة منتظمة لأولياء الأمور.</span></span></li>
-    </ul>
-   </div>
+  <div class="ways">
+   <span class="kicker"><span class="en">How we teach</span><span class="ar">أسلوبنا في التعليم</span></span>
+   <div class="way"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div><div><h3><span class="en">One teacher, one student</span><span class="ar">معلّم واحد لطالب واحد</span></h3><p><span class="en">Full attention in every class, at the student's own pace.</span><span class="ar">اهتمام كامل في كل حصة، وبالسرعة التي تناسب الطالب.</span></p></div></div>
+   <div class="way"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H4z"/><path d="M20 5h-4a3 3 0 0 0-2 1"/><path d="M20 5v13h-6"/></svg></div><div><h3><span class="en">Understanding, not only reciting</span><span class="ar">فهمٌ لا ترديد فقط</span></h3><p><span class="en">Rules are explained clearly in English, with meanings of what is read.</span><span class="ar">نشرح القواعد بوضوح بالإنجليزية، مع معاني ما يُقرأ.</span></p></div></div>
+   <div class="way"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></div><div><h3><span class="en">Clear progress for families</span><span class="ar">متابعة واضحة للأسرة</span></h3><p><span class="en">Regular updates so parents always know what their child has learned.</span><span class="ar">تقارير دورية ليعرف أولياء الأمور ما تعلّمه أبناؤهم.</span></p></div></div>
+   <div class="way"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 15.4l-4.8 2.5.9-5.4-3.9-3.8 5.4-.8z"/></svg></div><div><h3><span class="en">Values in every lesson</span><span class="ar">القيم في كل حصة</span></h3><p><span class="en">Manners, love for the Quran and good character come with the learning.</span><span class="ar">الأدب وحب القرآن وحسن الخلق جزء من كل درس.</span></p></div></div>
   </div>
  </div>
 </section>
 
-<section class="band" id="benefits" aria-labelledby="bh">
+<!-- COURSES -->
+<section class="band" id="courses">
  <div class="wrap">
-  <div class="head" data-reveal>
-   <span class="caption-1"><span class="en">What you get</span><span class="ar">ماذا ستجد معنا</span></span>
-   <h2 class="heading-2" id="bh"><span class="en">Private classes built around one student.</span><span class="ar">حصص خاصة مبنية حول طالب واحد.</span></h2>
-   <svg class="orn" viewBox="0 0 150 20" aria-hidden="true"><use href="#orn"/></svg>
+  <div class="head">
+   <span class="kicker"><span class="en">Our courses</span><span class="ar">دوراتنا</span></span>
+   <h2><span class="en">Choose where you want to begin.</span><span class="ar">اختر من أين تبدأ رحلتك.</span></h2>
+   <p><span class="en">Every course starts with a free assessment so we can place you at the right level.</span><span class="ar">كل دورة تبدأ بتقييم مجاني لنضعك في المستوى المناسب.</span></p>
   </div>
-  <div class="benefits">
-   <article class="benefit" data-reveal><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-speaker-high"/></svg></div><h3 class="heading-6"><span class="en">Correct recitation</span><span class="ar">تلاوة صحيحة</span></h3><p class="body-3"><span class="en">Your teacher listens to every verse and corrects Makharij and Tajweed in the moment.</span><span class="ar">يستمع المعلّم لكل آية ويصحح المخارج وأحكام التجويد في الحال.</span></p></article>
-   <article class="benefit" data-reveal><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-translate"/></svg></div><h3 class="heading-6"><span class="en">Explained in English</span><span class="ar">شرح بالإنجليزية</span></h3><p class="body-3"><span class="en">Rules and meanings are taught in a language you already understand.</span><span class="ar">تُشرح القواعد والمعاني بلغة تفهمها بالفعل.</span></p></article>
-   <article class="benefit" data-reveal><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg></div><h3 class="heading-6"><span class="en">Your time zone, your week</span><span class="ar">توقيتك وأسبوعك</span></h3><p class="body-3"><span class="en">Choose class times around school, work and family life.</span><span class="ar">اختر مواعيد الحصص حول المدرسة والعمل وحياة الأسرة.</span></p></article>
-   <article class="benefit" data-reveal><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-certificate"/></svg></div><h3 class="heading-6"><span class="en">Progress you can see</span><span class="ar">تقدّم واضح</span></h3><p class="body-3"><span class="en">Regular updates for parents, and a completion certificate when a level is finished.</span><span class="ar">متابعة منتظمة لأولياء الأمور، وشهادة إتمام عند إنهاء كل مستوى.</span></p></article>
+  <div class="grid4">
+   <article class="course">
+    <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 6c-2-1.5-5-2-8-1.5v14c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-14C17 4 14 4.5 12 6z"/><path d="M12 6v14"/></svg></div>
+    <h3><span class="en">Quran &amp; Tajweed</span><span class="ar">القرآن الكريم والتجويد</span></h3>
+    <p><span class="en">From the Arabic letters with the Noor Al-Bayan method to fluent recitation with correct Tajweed, plus a personal memorization (Hifz) plan.</span><span class="ar">من الحروف العربية بمنهج نور البيان إلى التلاوة المتقنة بأحكام التجويد، مع خطة حفظ شخصية.</span></p>
+    <dl class="meta"><div><dt><span class="en">Level</span><span class="ar">المستوى</span></dt><dd><span class="en">Beginner → Advanced</span><span class="ar">مبتدئ ← متقدم</span></dd></div><div><dt><span class="en">Duration</span><span class="ar">المدة</span></dt><dd><span class="en">3–6 months / level</span><span class="ar">٣–٦ أشهر للمستوى</span></dd></div></dl>
+   </article>
+   <article class="course">
+    <div class="ic"><span class="glyph">ع</span></div>
+    <h3><span class="en">Arabic Language</span><span class="ar">اللغة العربية</span></h3>
+    <p><span class="en">Reading, writing, vocabulary and simple conversation in Modern Standard Arabic, with a focus on understanding the Quran.</span><span class="ar">القراءة والكتابة والمفردات والمحادثة البسيطة بالعربية الفصحى، مع التركيز على فهم القرآن.</span></p>
+    <dl class="meta"><div><dt><span class="en">Level</span><span class="ar">المستوى</span></dt><dd><span class="en">Beginner → Intermediate</span><span class="ar">مبتدئ ← متوسط</span></dd></div><div><dt><span class="en">Duration</span><span class="ar">المدة</span></dt><dd><span class="en">6 months / level</span><span class="ar">٦ أشهر للمستوى</span></dd></div></dl>
+   </article>
+   <article class="course">
+    <div class="ic"><svg viewBox="0 0 24 24"><path d="M15.5 4.5A8 8 0 1 0 19.5 16a6.5 6.5 0 1 1-4-11.5z"/><path d="M18 6.5l.8 1.7 1.7.3-1.3 1.2.3 1.8-1.5-.9-1.5.9.3-1.8-1.3-1.2 1.7-.3z"/></svg></div>
+    <h3><span class="en">Islamic Studies</span><span class="ar">الدراسات الإسلامية</span></h3>
+    <p><span class="en">Aqeedah, the Fiqh of worship, Seerah, selected Hadith and Islamic manners — taught simply and practically.</span><span class="ar">العقيدة وفقه العبادات والسيرة النبوية وأحاديث مختارة والآداب الإسلامية — بأسلوب بسيط وعملي.</span></p>
+    <dl class="meta"><div><dt><span class="en">Level</span><span class="ar">المستوى</span></dt><dd><span class="en">All levels</span><span class="ar">جميع المستويات</span></dd></div><div><dt><span class="en">Duration</span><span class="ar">المدة</span></dt><dd><span class="en">3 months / module</span><span class="ar">٣ أشهر للوحدة</span></dd></div></dl>
+   </article>
+   <article class="course kids">
+    <span class="tag"><span class="en">Ages 5–12</span><span class="ar">من ٥ إلى ١٢ سنة</span></span>
+    <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><path d="M9 9.5h.01M15 9.5h.01" stroke-width="2.6"/></svg></div>
+    <h3><span class="en">Kids Program</span><span class="ar">برنامج الأطفال</span></h3>
+    <p><span class="en">Short, playful lessons: Noor Al-Bayan, short surahs, daily duas, stories of the Prophets and first Arabic words.</span><span class="ar">حصص قصيرة ممتعة: نور البيان، قصار السور، الأدعية اليومية، قصص الأنبياء، وأول كلمات بالعربية.</span></p>
+    <dl class="meta"><div><dt><span class="en">Level</span><span class="ar">المستوى</span></dt><dd><span class="en">Beginner</span><span class="ar">مبتدئ</span></dd></div><div><dt><span class="en">Duration</span><span class="ar">المدة</span></dt><dd><span class="en">30-min classes, ongoing</span><span class="ar">حصص ٣٠ دقيقة، مستمر</span></dd></div></dl>
+   </article>
   </div>
  </div>
 </section>
 
-<section class="band paper" aria-label="Our promise">
+<!-- HOW IT WORKS -->
+<section class="band dark lattice" id="how">
  <div class="wrap">
-  <div class="tagline">
-   <p class="heading-2 rv"><span class="en">Every class brings your family a little closer to the Quran: reading it correctly, understanding its words, and loving it.</span><span class="ar">في كل حصة تقترب أسرتك خطوة من القرآن: تقرؤه قراءة صحيحة، وتفهم كلماته، وتحبّه.</span></p>
-  </div>
- </div>
-</section>
-
-<section class="band" id="programs">
- <div class="wrap">
-  <div class="head" data-reveal>
-   <span class="caption-1"><span class="en">Programs</span><span class="ar">البرامج</span></span>
-   <h2 class="heading-2"><span class="en">Choose where you want to begin.</span><span class="ar">اختر من أين تبدأ.</span></h2>
-   <p class="body-3"><span class="en">Your free trial class includes a level check, so the teacher can place you in the right program.</span><span class="ar">الحصة التجريبية المجانية تشمل تحديد المستوى، ليضعك المعلّم في البرنامج المناسب.</span></p>
-  </div>
-  <div class="programs">
-   <article class="prog" data-reveal><div class="top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-smiley"/></svg></div><span class="badge caption-3"><span class="en">Kids and beginners</span><span class="ar">للأطفال والمبتدئين</span></span></div>
-    <h3 class="heading-6"><span class="en">The Light Journey</span><span class="ar">رحلة النور</span><small class="caption-1"><span class="en">Noor Al Bayan and Quran</span><span class="ar">نور البيان والقرآن</span></small></h3>
-    <p class="body-3"><span class="en">Children and beginners learn the letters and start reading the Quran with the interactive Noor Al Bayan method.</span><span class="ar">يتعلّم الأطفال والمبتدئون الحروف ويبدؤون قراءة القرآن بمنهج نور البيان التفاعلي.</span></p>
-    <dl class="body-6"><div><dt><span class="en">Class length</span><span class="ar">مدة الحصة</span></dt><dd class="body-4"><span class="en">30 or 60 min</span><span class="ar">30 أو 60 دقيقة</span></dd></div><div><dt><span class="en">Price</span><span class="ar">السعر</span></dt><dd class="body-4"><span class="en">From $40 / month</span><span class="ar">من 40$ شهريًا</span></dd></div></dl>
-    <a class="more button-md" href="#pricing" data-goto="light"><span class="en">See plans</span><span class="ar">شاهد الباقات</span><svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></article>
-   <article class="prog" data-reveal><div class="top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-book-bookmark"/></svg></div></div>
-    <h3 class="heading-6"><span class="en">The Hifz Journey</span><span class="ar">رحلة الحفظ</span><small class="caption-1"><span class="en">Quran memorization</span><span class="ar">حفظ القرآن الكريم</span></small></h3>
-    <p class="body-3"><span class="en">Memorize with a daily system of new lesson plus revision, so what you memorize stays firm.</span><span class="ar">احفظ بنظام يومي يجمع الدرس الجديد والمراجعة، ليبقى حفظك ثابتًا.</span></p>
-    <dl class="body-6"><div><dt><span class="en">Class length</span><span class="ar">مدة الحصة</span></dt><dd class="body-4"><span class="en">30 or 60 min</span><span class="ar">30 أو 60 دقيقة</span></dd></div><div><dt><span class="en">Price</span><span class="ar">السعر</span></dt><dd class="body-4"><span class="en">From $40 / month</span><span class="ar">من 40$ شهريًا</span></dd></div></dl>
-    <a class="more button-md" href="#pricing" data-goto="hifz"><span class="en">See plans</span><span class="ar">شاهد الباقات</span><svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></article>
-   <article class="prog" data-reveal><div class="top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-book-open-text"/></svg></div></div>
-    <h3 class="heading-6"><span class="en">Quran Excellence</span><span class="ar">إتقان القرآن</span><small class="caption-1"><span class="en">Advanced Tajweed</span><span class="ar">التجويد المتقدم</span></small></h3>
-    <p class="body-3"><span class="en">Refine your Makharij and recitation with teachers who hold Ijazah, including an Ijazah track.</span><span class="ar">أتقن المخارج والتلاوة مع معلمين مُجازين، ومنها مسار للإجازة.</span></p>
-    <dl class="body-6"><div><dt><span class="en">Class length</span><span class="ar">مدة الحصة</span></dt><dd class="body-4"><span class="en">45 or 60 min</span><span class="ar">45 أو 60 دقيقة</span></dd></div><div><dt><span class="en">Price</span><span class="ar">السعر</span></dt><dd class="body-4"><span class="en">From $72 / month</span><span class="ar">من 72$ شهريًا</span></dd></div></dl>
-    <a class="more button-md" href="#pricing" data-goto="tajweed"><span class="en">See plans</span><span class="ar">شاهد الباقات</span><svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></article>
-   <article class="prog" data-reveal><div class="top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-chat-teardrop-text"/></svg></div></div>
-    <h3 class="heading-6"><span class="en">The Arabic Speaker</span><span class="ar">المتحدث بالعربية</span><small class="caption-1"><span class="en">Arabic conversation</span><span class="ar">المحادثة بالعربية</span></small></h3>
-    <p class="body-3"><span class="en">Start speaking Arabic from your first class through real life situations.</span><span class="ar">ابدأ التحدث بالعربية من أول حصة من خلال مواقف من الحياة اليومية.</span></p>
-    <dl class="body-6"><div><dt><span class="en">Class length</span><span class="ar">مدة الحصة</span></dt><dd class="body-4"><span class="en">30 to 60 min</span><span class="ar">من 30 إلى 60 دقيقة</span></dd></div><div><dt><span class="en">Price</span><span class="ar">السعر</span></dt><dd class="body-4"><span class="en">From $85 / month</span><span class="ar">من 85$ شهريًا</span></dd></div></dl>
-    <a class="more button-md" href="#pricing" data-goto="arabic"><span class="en">See plans</span><span class="ar">شاهد الباقات</span><svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></article>
-   <article class="prog" data-reveal><div class="top"><div class="tile"><svg class="ico" aria-hidden="true"><use href="#i-mosque"/></svg></div></div>
-    <h3 class="heading-6"><span class="en">Islamic Studies</span><span class="ar">الدراسات الإسلامية</span><small class="caption-1"><span class="en">Faith and daily practice</span><span class="ar">العقيدة والعبادات</span></small></h3>
-    <p class="body-3"><span class="en">Aqeedah, the Fiqh of worship, Seerah and Islamic manners, taught simply and practically.</span><span class="ar">العقيدة وفقه العبادات والسيرة والآداب الإسلامية، بأسلوب بسيط وعملي.</span></p>
-    <dl class="body-6"><div><dt><span class="en">Level</span><span class="ar">المستوى</span></dt><dd class="body-4"><span class="en">All levels</span><span class="ar">جميع المستويات</span></dd></div><div><dt><span class="en">Price</span><span class="ar">السعر</span></dt><dd class="body-4"><span class="en">Ask us</span><span class="ar">اسألنا</span></dd></div></dl>
-    <a class="more button-md" data-wa href="https://wa.me/201044263925"><span class="en">Ask on WhatsApp</span><span class="ar">اسأل على واتساب</span><svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></article>
-  </div>
- </div>
-</section>
-
-<section class="band dark" id="how">
- <div class="wrap">
-  <div class="head" data-reveal>
-   <span class="caption-1"><span class="en">How it works</span><span class="ar">كيف نبدأ</span></span>
-   <h2 class="heading-2"><span class="en">Three steps to your first class.</span><span class="ar">ثلاث خطوات لأول حصة.</span></h2>
-   <svg class="orn" viewBox="0 0 150 20" aria-hidden="true"><use href="#orn-l"/></svg>
+  <div class="head">
+   <span class="kicker"><span class="en">How it works</span><span class="ar">كيف تبدأ</span></span>
+   <h2><span class="en">Three simple steps to your first lesson.</span><span class="ar">ثلاث خطوات بسيطة لأول حصة.</span></h2>
   </div>
   <ol class="steps">
-   <li class="step" data-reveal><div class="n heading-6">1</div><h3 class="heading-6"><span class="en">Message us on WhatsApp</span><span class="ar">راسلنا على واتساب</span></h3><p class="body-3"><span class="en">Tell us who the student is and the times that suit you. We reply to arrange your free trial.</span><span class="ar">أخبرنا عن الطالب والمواعيد المناسبة لك، ونرد عليك لترتيب الحصة المجانية.</span></p></li>
-   <li class="step" data-reveal><div class="n heading-6">2</div><h3 class="heading-6"><span class="en">Meet your teacher</span><span class="ar">قابل معلّمك</span></h3><p class="body-3"><span class="en">A relaxed online class where the teacher gets to know you and checks your level.</span><span class="ar">حصة أونلاين هادئة يتعرّف فيها المعلّم عليك ويحدد مستواك.</span></p></li>
-   <li class="step" data-reveal><div class="n heading-6">3</div><h3 class="heading-6"><span class="en">Start your monthly plan</span><span class="ar">ابدأ باقتك الشهرية</span></h3><p class="body-3"><span class="en">Pick the plan that fits your week and begin regular classes with a clear learning plan.</span><span class="ar">اختر الباقة التي تناسب أسبوعك وابدأ حصصك المنتظمة بخطة تعلّم واضحة.</span></p></li>
+   <li class="step"><div class="n">1</div><h3><span class="en">Book a free trial</span><span class="ar">احجز حصة تجريبية مجانية</span></h3><p><span class="en">Fill in the short form or message us on WhatsApp with your preferred course and time.</span><span class="ar">املأ النموذج القصير أو راسلنا على واتساب بالدورة والموعد المناسبين لك.</span></p></li>
+   <li class="step"><div class="n">2</div><h3><span class="en">Meet your teacher</span><span class="ar">قابل معلّمك</span></h3><p><span class="en">A relaxed online session where the teacher gets to know you and assesses your level.</span><span class="ar">جلسة أونلاين هادئة يتعرّف فيها المعلّم عليك ويقيّم مستواك.</span></p></li>
+   <li class="step"><div class="n">3</div><h3><span class="en">Start your journey</span><span class="ar">ابدأ رحلتك</span></h3><p><span class="en">Pick a monthly plan and begin regular classes with a clear learning plan.</span><span class="ar">اختر باقتك الشهرية وابدأ حصصك المنتظمة بخطة تعلّم واضحة.</span></p></li>
   </ol>
-  <div class="cta-row"><a class="btn light big button-md" data-wa href="https://wa.me/201044263925?text=Hello%2C%20I%27d%20like%20to%20book%20a%20free%20trial%20class%20at%20Al%20Kalim%20Altayyeb%20Academy."><svg class="ico" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg><span class="en">Book a free trial on WhatsApp</span><span class="ar">احجز حصة مجانية على واتساب</span></a></div>
+  <div class="steps-cta">
+   <a class="btn light" href="#contact"><span class="en">Book a Free Trial</span><span class="ar">احجز حصتك المجانية</span></a>
+   <a class="btn wa" href="https://wa.me/201044263925"><svg aria-hidden="true"><use href="#wa"/></svg><span class="en">WhatsApp</span><span class="ar">واتساب</span></a>
+  </div>
  </div>
 </section>
 
+<!-- PRICING -->
 <section class="band paper" id="pricing">
  <div class="wrap">
-  <div class="head" data-reveal>
-   <span class="caption-1"><span class="en">Monthly plans</span><span class="ar">الباقات الشهرية</span></span>
-   <h2 class="heading-2"><span class="en">Clear monthly prices for every program.</span><span class="ar">أسعار شهرية واضحة لكل برنامج.</span></h2>
-   <p class="body-3"><span class="en">Choose a program, then how often you'd like to learn.</span><span class="ar">اختر البرنامج، ثم عدد الحصص المناسب لك.</span></p>
+  <div class="head">
+   <span class="kicker"><span class="en">Monthly plans</span><span class="ar">الباقات الشهرية</span></span>
+   <h2><span class="en">Clear monthly prices for every program.</span><span class="ar">أسعار شهرية واضحة لكل برنامج.</span></h2>
+   <p><span class="en">Choose a program, then how often you'd like to learn. Your first trial class is free.</span><span class="ar">اختر البرنامج، ثم عدد الحصص المناسب لك. الحصة التجريبية الأولى مجانية.</span></p>
   </div>
-  <div data-reveal>
-   <div class="ptabs" role="tablist" aria-label="Programs"><button class="button-sm" type="button" role="tab" id="tab-light" aria-controls="p-light" aria-selected="true" tabindex="0"><span class="en">The Light Journey</span><span class="ar">رحلة النور</span></button><button class="button-sm" type="button" role="tab" id="tab-hifz" aria-controls="p-hifz" aria-selected="false" tabindex="-1"><span class="en">The Hifz Journey</span><span class="ar">رحلة الحفظ</span></button><button class="button-sm" type="button" role="tab" id="tab-tajweed" aria-controls="p-tajweed" aria-selected="false" tabindex="-1"><span class="en">Quran Excellence</span><span class="ar">إتقان القرآن</span></button><button class="button-sm" type="button" role="tab" id="tab-arabic" aria-controls="p-arabic" aria-selected="false" tabindex="-1"><span class="en">The Arabic Speaker</span><span class="ar">المتحدث بالعربية</span></button></div>
-   <div class="ppanel" role="tabpanel" id="p-light" aria-labelledby="tab-light"><p class="psub title-3"><span class="en">Noor Al Bayan and Quran</span><span class="ar">نور البيان والقرآن</span></p><div class="tiers"><div class="tier"><span class="nm title-4"><span class="en">Silver</span><span class="ar">المسار الفضي</span></span><div class="pr heading-3">$40</div><span class="d body-6"><span class="en">8 classes a month</span><span class="ar">8 حصص شهريًا</span></span><span class="d body-6"><span class="en">30 min each</span><span class="ar">30 دقيقة للحصة</span></span></div><div class="tier mid"><span class="nm title-4"><span class="en">Golden</span><span class="ar">المسار الذهبي</span></span><div class="pr heading-3">$60</div><span class="d body-6"><span class="en">12 classes a month</span><span class="ar">12 حصة شهريًا</span></span><span class="d body-6"><span class="en">30 min each</span><span class="ar">30 دقيقة للحصة</span></span></div><div class="tier"><span class="nm title-4"><span class="en">Diamond</span><span class="ar">المسار الماسي</span></span><div class="pr heading-3">$80</div><span class="d body-6"><span class="en">8 classes a month</span><span class="ar">8 حصص شهريًا</span></span><span class="d body-6"><span class="en">60 min each</span><span class="ar">60 دقيقة للحصة</span></span></div></div><p class="tip body-6"><span class="en">We use the interactive Noor Al Bayan method, so learning feels like a joyful experience rather than just another lesson.</span><span class="ar">نستخدم منهج نور البيان التفاعلي، ليصبح التعلّم تجربة ممتعة لا مجرد درس آخر.</span></p></div>
-<div class="ppanel" role="tabpanel" id="p-hifz" aria-labelledby="tab-hifz" hidden><p class="psub title-3"><span class="en">Quran memorization</span><span class="ar">حفظ القرآن الكريم</span></p><div class="tiers"><div class="tier"><span class="nm title-4"><span class="en">Hifz Lite</span><span class="ar">الحفظ الأساسي</span></span><div class="pr heading-3">$40</div><span class="d body-6"><span class="en">8 classes a month</span><span class="ar">8 حصص شهريًا</span></span><span class="d body-6"><span class="en">30 min each</span><span class="ar">30 دقيقة للحصة</span></span></div><div class="tier mid"><span class="nm title-4"><span class="en">Hifz Pro</span><span class="ar">الحفظ المتقدم</span></span><div class="pr heading-3">$60</div><span class="d body-6"><span class="en">12 classes a month</span><span class="ar">12 حصة شهريًا</span></span><span class="d body-6"><span class="en">30 min each</span><span class="ar">30 دقيقة للحصة</span></span></div><div class="tier"><span class="nm title-4"><span class="en">Intensive</span><span class="ar">المكثّف</span></span><div class="pr heading-3">$80</div><span class="d body-6"><span class="en">8 classes a month</span><span class="ar">8 حصص شهريًا</span></span><span class="d body-6"><span class="en">60 min each</span><span class="ar">60 دقيقة للحصة</span></span></div></div><p class="tip body-6"><span class="en">A dual focus system (new lesson plus revision) keeps your memorization permanent and precise.</span><span class="ar">نظام مزدوج (درس جديد ومراجعة) ليبقى حفظك ثابتًا ودقيقًا.</span></p></div>
-<div class="ppanel" role="tabpanel" id="p-tajweed" aria-labelledby="tab-tajweed" hidden><p class="psub title-3"><span class="en">Advanced Tajweed</span><span class="ar">التجويد المتقدم</span></p><div class="tiers"><div class="tier"><span class="nm title-4"><span class="en">Murattal</span><span class="ar">المرتّل</span></span><div class="pr heading-3">$72</div><span class="d body-6"><span class="en">8 classes a month</span><span class="ar">8 حصص شهريًا</span></span><span class="d body-6"><span class="en">45 min each</span><span class="ar">45 دقيقة للحصة</span></span></div><div class="tier mid"><span class="nm title-4"><span class="en">Scholar</span><span class="ar">المتقن</span></span><div class="pr heading-3">$108</div><span class="d body-6"><span class="en">12 classes a month</span><span class="ar">12 حصة شهريًا</span></span><span class="d body-6"><span class="en">45 min each</span><span class="ar">45 دقيقة للحصة</span></span></div><div class="tier"><span class="nm title-4"><span class="en">Ijazah</span><span class="ar">الإجازة</span></span><div class="pr heading-3">$96</div><span class="d body-6"><span class="en">8 classes a month</span><span class="ar">8 حصص شهريًا</span></span><span class="d body-6"><span class="en">60 min each</span><span class="ar">60 دقيقة للحصة</span></span></div></div><p class="tip body-6"><span class="en">Learn from Ijazah holders to refine your Makharij and deepen your connection with the text.</span><span class="ar">تعلّم على يد معلمين مُجازين لضبط المخارج وتعميق صلتك بالنص القرآني.</span></p></div>
-<div class="ppanel" role="tabpanel" id="p-arabic" aria-labelledby="tab-arabic" hidden><p class="psub title-3"><span class="en">Arabic conversation</span><span class="ar">المحادثة بالعربية</span></p><div class="tiers"><div class="tier"><span class="nm title-4"><span class="en">First Steps</span><span class="ar">الخطوات الأولى</span></span><div class="pr heading-3">$85</div><span class="d body-6"><span class="en">8 classes a month</span><span class="ar">8 حصص شهريًا</span></span><span class="d body-6"><span class="en">30 min each</span><span class="ar">30 دقيقة للحصة</span></span></div><div class="tier mid"><span class="nm title-4"><span class="en">Fluency</span><span class="ar">الطلاقة</span></span><div class="pr heading-3">$130</div><span class="d body-6"><span class="en">12 classes a month</span><span class="ar">12 حصة شهريًا</span></span><span class="d body-6"><span class="en">45 min each</span><span class="ar">45 دقيقة للحصة</span></span></div><div class="tier"><span class="nm title-4"><span class="en">Advanced</span><span class="ar">المتقدم</span></span><div class="pr heading-3">$150</div><span class="d body-6"><span class="en">8 classes a month</span><span class="ar">8 حصص شهريًا</span></span><span class="d body-6"><span class="en">60 min each</span><span class="ar">60 دقيقة للحصة</span></span></div></div><p class="tip body-6"><span class="en">Classes are built on real life scenarios, so you start speaking Arabic confidently from day one.</span><span class="ar">حصصنا مبنية على مواقف من الحياة اليومية، لتبدأ التحدث بالعربية بثقة من اليوم الأول.</span></p></div>
+  <div class="ptabs" role="tablist" aria-label="Programs"><button type="button" role="tab" id="tab-light" aria-controls="p-light" aria-selected="true" data-prog="light"><span class="en">The Light Journey</span><span class="ar">رحلة النور</span></button><button type="button" role="tab" id="tab-hifz" aria-controls="p-hifz" aria-selected="false" data-prog="hifz"><span class="en">The Hifz Journey</span><span class="ar">رحلة الحفظ</span></button><button type="button" role="tab" id="tab-tajweed" aria-controls="p-tajweed" aria-selected="false" data-prog="tajweed"><span class="en">Quran Excellence</span><span class="ar">إتقان القرآن</span></button><button type="button" role="tab" id="tab-arabic" aria-controls="p-arabic" aria-selected="false" data-prog="arabic"><span class="en">The Arabic Speaker</span><span class="ar">المتحدث بالعربية</span></button></div>
+  <div class="ppanel" role="tabpanel" id="p-light" aria-labelledby="tab-light"><p class="psub"><span class="en">Noor Al-Bayan &amp; Quran</span><span class="ar">نور البيان والقرآن</span></p><div class="tiers"><div class="tier"><b><span class="en">Silver</span><span class="ar">المسار الفضي</span></b><div class="price">$40</div><span class="d"><span class="en">8 sessions / mo</span><span class="ar">8 حصص شهريًا</span></span><span class="d"><span class="en">30 min each</span><span class="ar">30 دقيقة للحصة</span></span></div><div class="tier mid"><b><span class="en">Golden</span><span class="ar">المسار الذهبي</span></b><div class="price">$60</div><span class="d"><span class="en">12 sessions / mo</span><span class="ar">12 حصة شهريًا</span></span><span class="d"><span class="en">30 min each</span><span class="ar">30 دقيقة للحصة</span></span></div><div class="tier"><b><span class="en">Diamond</span><span class="ar">المسار الماسي</span></b><div class="price">$80</div><span class="d"><span class="en">8 sessions / mo</span><span class="ar">8 حصص شهريًا</span></span><span class="d"><span class="en">60 min each</span><span class="ar">60 دقيقة للحصة</span></span></div></div><p class="tip"><span class="en">We use the interactive “Noor Al-Bayan” method, turning learning into a joyful experience rather than just another lesson.</span><span class="ar">نستخدم منهج «نور البيان» التفاعلي، ليصبح التعلّم تجربة ممتعة لا مجرد درس آخر.</span></p></div>
+<div class="ppanel" role="tabpanel" id="p-hifz" aria-labelledby="tab-hifz" hidden><p class="psub"><span class="en">Quran memorization</span><span class="ar">حفظ القرآن الكريم</span></p><div class="tiers"><div class="tier"><b><span class="en">Hifz Lite</span><span class="ar">الحفظ الأساسي</span></b><div class="price">$40</div><span class="d"><span class="en">8 sessions / mo</span><span class="ar">8 حصص شهريًا</span></span><span class="d"><span class="en">30 min each</span><span class="ar">30 دقيقة للحصة</span></span></div><div class="tier mid"><b><span class="en">Hifz Pro</span><span class="ar">الحفظ المتقدم</span></b><div class="price">$60</div><span class="d"><span class="en">12 sessions / mo</span><span class="ar">12 حصة شهريًا</span></span><span class="d"><span class="en">30 min each</span><span class="ar">30 دقيقة للحصة</span></span></div><div class="tier"><b><span class="en">Intensive</span><span class="ar">المكثّف</span></b><div class="price">$80</div><span class="d"><span class="en">8 sessions / mo</span><span class="ar">8 حصص شهريًا</span></span><span class="d"><span class="en">60 min each</span><span class="ar">60 دقيقة للحصة</span></span></div></div><p class="tip"><span class="en">A dual-focus system (new lesson + revision) keeps your memorization permanent and precise.</span><span class="ar">نظام مزدوج (درس جديد + مراجعة) ليبقى حفظك ثابتًا ودقيقًا.</span></p></div>
+<div class="ppanel" role="tabpanel" id="p-tajweed" aria-labelledby="tab-tajweed" hidden><p class="psub"><span class="en">Advanced Tajweed</span><span class="ar">التجويد المتقدم</span></p><div class="tiers"><div class="tier"><b><span class="en">Murattal</span><span class="ar">المرتّل</span></b><div class="price">$72</div><span class="d"><span class="en">8 sessions / mo</span><span class="ar">8 حصص شهريًا</span></span><span class="d"><span class="en">45 min each</span><span class="ar">45 دقيقة للحصة</span></span></div><div class="tier mid"><b><span class="en">Scholar</span><span class="ar">المتقن</span></b><div class="price">$108</div><span class="d"><span class="en">12 sessions / mo</span><span class="ar">12 حصة شهريًا</span></span><span class="d"><span class="en">45 min each</span><span class="ar">45 دقيقة للحصة</span></span></div><div class="tier"><b><span class="en">Ijazah</span><span class="ar">الإجازة</span></b><div class="price">$96</div><span class="d"><span class="en">8 sessions / mo</span><span class="ar">8 حصص شهريًا</span></span><span class="d"><span class="en">60 min each</span><span class="ar">60 دقيقة للحصة</span></span></div></div><p class="tip"><span class="en">Learn from Ijazah holders to refine your Makharij and deepen your connection with the text.</span><span class="ar">تعلّم على يد معلمين مُجازين لضبط مخارج الحروف وتعميق صلتك بالنص القرآني.</span></p></div>
+<div class="ppanel" role="tabpanel" id="p-arabic" aria-labelledby="tab-arabic" hidden><p class="psub"><span class="en">Arabic conversation</span><span class="ar">المحادثة بالعربية</span></p><div class="tiers"><div class="tier"><b><span class="en">First Steps</span><span class="ar">الخطوات الأولى</span></b><div class="price">$85</div><span class="d"><span class="en">8 sessions / mo</span><span class="ar">8 حصص شهريًا</span></span><span class="d"><span class="en">30 min each</span><span class="ar">30 دقيقة للحصة</span></span></div><div class="tier mid"><b><span class="en">Fluency</span><span class="ar">الطلاقة</span></b><div class="price">$130</div><span class="d"><span class="en">12 sessions / mo</span><span class="ar">12 حصة شهريًا</span></span><span class="d"><span class="en">45 min each</span><span class="ar">45 دقيقة للحصة</span></span></div><div class="tier"><b><span class="en">Advanced</span><span class="ar">المتقدم</span></b><div class="price">$150</div><span class="d"><span class="en">8 sessions / mo</span><span class="ar">8 حصص شهريًا</span></span><span class="d"><span class="en">60 min each</span><span class="ar">60 دقيقة للحصة</span></span></div></div><p class="tip"><span class="en">Classes are built on real-life scenarios, so you start speaking Arabic confidently from day one.</span><span class="ar">حصصنا مبنية على مواقف من الحياة اليومية، لتبدأ التحدث بالعربية بثقة من اليوم الأول.</span></p></div>
 
-  </div>
-  <div class="assure body-4" data-reveal>
-   <span><svg class="ico" aria-hidden="true"><use href="#i-check-circle"/></svg><span class="en">First class free, no commitment</span><span class="ar">الحصة الأولى مجانية بدون التزام</span></span>
-   <span><svg class="ico" aria-hidden="true"><use href="#i-users-three"/></svg><span class="en">Family discount 15 to 20%</span><span class="ar">خصم عائلي من 15 إلى 20٪</span></span>
-   <span><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg><span class="en">Any time zone</span><span class="ar">مواعيد تناسب كل التوقيتات</span></span>
-   <span><svg class="ico" aria-hidden="true"><use href="#i-certificate"/></svg><span class="en">Completion certificates</span><span class="ar">شهادات إتمام</span></span>
-  </div>
-  <div class="pricing-cta" data-reveal>
-   <a class="btn primary big button-md" data-wa href="https://wa.me/201044263925?text=Hello%2C%20I%27d%20like%20to%20book%20a%20free%20trial%20class%20at%20Al%20Kalim%20Altayyeb%20Academy."><svg class="ico" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg><span class="en">Book a free trial on WhatsApp</span><span class="ar">احجز حصة مجانية على واتساب</span></a>
-  </div>
+  <div class="perks"><span><span class="en">Family discount 15–20%</span><span class="ar">خصم عائلي ١٥–٢٠٪</span></span><span><span class="en">Any time zone</span><span class="ar">مواعيد تناسب كل التوقيتات</span></span><span><span class="en">Completion certificates</span><span class="ar">شهادات إتمام</span></span></div>
+  <div class="pcta"><a class="btn primary" href="#contact" id="pBook"><span class="en">Book a Free Trial</span><span class="ar">احجز حصة تجريبية مجانية</span></a><a class="btn wa" href="https://wa.me/201044263925"><svg aria-hidden="true"><use href="#wa"/></svg><span class="en">Ask on WhatsApp</span><span class="ar">اسأل على واتساب</span></a></div>
  </div>
 </section>
 
-<section class="band" id="faq">
+<!-- FAQ -->
+<section class="band paper" id="faq">
  <div class="wrap faq">
-  <div class="head" data-reveal>
-   <span class="caption-1"><span class="en">FAQ</span><span class="ar">الأسئلة الشائعة</span></span>
-   <h2 class="heading-2"><span class="en">Questions families ask before they start.</span><span class="ar">أسئلة تسألها الأسر قبل البدء.</span></h2>
-   <p class="body-3"><span class="en">Don't see your question? Ask us on WhatsApp.</span><span class="ar">لم تجد سؤالك؟ اسألنا على واتساب.</span></p>
+  <div class="head">
+   <span class="kicker"><span class="en">FAQ</span><span class="ar">الأسئلة الشائعة</span></span>
+   <h2><span class="en">Questions families often ask.</span><span class="ar">أسئلة تتكرر من الأسر.</span></h2>
+   <p><span class="en">Can't find your answer? Message us on WhatsApp and we'll reply as soon as we can.</span><span class="ar">لم تجد إجابتك؟ راسلنا على واتساب وسنرد عليك في أقرب وقت.</span></p>
   </div>
-  <div data-reveal>
-   <details open><summary class="title-3"><span class="en">Do I need to know any Arabic before starting?</span><span class="ar">هل أحتاج لمعرفة العربية قبل البدء؟</span><span class="pm" aria-hidden="true"></span></summary><p class="body-3"><span class="en">No. Many of our students start from zero. Your teacher begins with the letters and explains everything in English.</span><span class="ar">لا. كثير من طلابنا يبدؤون من الصفر، ويبدأ المعلّم معك من الحروف ويشرح كل شيء بالإنجليزية.</span></p></details>
-<details><summary class="title-3"><span class="en">How does the free trial class work?</span><span class="ar">كيف تتم الحصة التجريبية المجانية؟</span><span class="pm" aria-hidden="true"></span></summary><p class="body-3"><span class="en">Message us on WhatsApp or send the form. We agree on a time, connect you with a teacher and check your level. There is no commitment to continue.</span><span class="ar">راسلنا على واتساب أو أرسل النموذج. نتفق على موعد، ونوصلك بمعلّم يحدد مستواك، دون أي التزام بالاستمرار.</span></p></details>
-<details><summary class="title-3"><span class="en">What do I need for online classes?</span><span class="ar">ماذا أحتاج للحصص الأونلاين؟</span><span class="pm" aria-hidden="true"></span></summary><p class="body-3"><span class="en">A laptop, tablet or phone with a stable internet connection, and a headset if possible. We share the class link with you before the lesson.</span><span class="ar">جهاز كمبيوتر أو تابلت أو موبايل مع إنترنت مستقر، وسماعة إن أمكن. نرسل لك رابط الحصة قبل موعدها.</span></p></details>
-<details><summary class="title-3"><span class="en">How long is each class?</span><span class="ar">ما مدة الحصة الواحدة؟</span><span class="pm" aria-hidden="true"></span></summary><p class="body-3"><span class="en">Classes are 30, 45 or 60 minutes depending on your plan. Children usually start with 30 minute classes.</span><span class="ar">مدة الحصة 30 أو 45 أو 60 دقيقة حسب الباقة، والأطفال يبدؤون غالبًا بحصص مدتها 30 دقيقة.</span></p></details>
-<details><summary class="title-3"><span class="en">Can I choose my class times?</span><span class="ar">هل يمكنني اختيار مواعيد الحصص؟</span><span class="pm" aria-hidden="true"></span></summary><p class="body-3"><span class="en">Yes. Classes are scheduled in your own time zone, around school, work and family.</span><span class="ar">نعم، نحدد الحصص حسب توقيت بلدك وبما يناسب المدرسة والعمل والأسرة.</span></p></details>
-<details><summary class="title-3"><span class="en">Do you offer a family discount?</span><span class="ar">هل يوجد خصم للعائلات؟</span><span class="pm" aria-hidden="true"></span></summary><p class="body-3"><span class="en">Yes. Families with more than one student get 15 to 20% off. Each student keeps their own classes and plan.</span><span class="ar">نعم، للأسر التي لديها أكثر من طالب خصم من 15 إلى 20٪، ولكل طالب حصصه وخطته الخاصة.</span></p></details>
-<details><summary class="title-3"><span class="en">Do students receive certificates?</span><span class="ar">هل يحصل الطلاب على شهادات؟</span><span class="pm" aria-hidden="true"></span></summary><p class="body-3"><span class="en">Yes. Students receive a completion certificate when they finish a program level.</span><span class="ar">نعم، يحصل الطالب على شهادة إتمام عند إنهاء مستوى البرنامج.</span></p></details>
-<details><summary class="title-3"><span class="en">Who teaches the Tajweed and Ijazah tracks?</span><span class="ar">من يُدرّس مسارات التجويد والإجازة؟</span><span class="pm" aria-hidden="true"></span></summary><p class="body-3"><span class="en">The Quran Excellence program, including the Ijazah track, is taught by teachers who hold Ijazah.</span><span class="ar">برنامج إتقان القرآن، ومنه مسار الإجازة، يُدرّسه معلمون حاصلون على الإجازة.</span></p></details>
-
+  <div>
+   <details open><summary><span class="en">Do I need to know any Arabic before starting?</span><span class="ar">هل أحتاج لمعرفة العربية قبل البدء؟</span></summary><p><span class="en">No. Many of our students start from zero. Your teacher will begin with the letters and explain everything in English.</span><span class="ar">لا. كثير من طلابنا يبدؤون من الصفر، ويبدأ المعلّم معك من الحروف ويشرح كل شيء بالإنجليزية.</span></p></details>
+   <details><summary><span class="en">How does the free trial class work?</span><span class="ar">كيف تتم الحصة التجريبية المجانية؟</span></summary><p><span class="en">Send us the form or a WhatsApp message. We'll agree on a time, connect you with a teacher, and assess your level — with no obligation to continue.</span><span class="ar">أرسل النموذج أو رسالة واتساب، ونتفق على موعد، ونوصلك بمعلّم يقيّم مستواك — دون أي التزام بالاستمرار.</span></p></details>
+   <details><summary><span class="en">What do I need for online classes?</span><span class="ar">ماذا أحتاج للحصص الأونلاين؟</span></summary><p><span class="en">A laptop, tablet or phone with a stable internet connection, a headset if possible, and Zoom or Google Meet installed.</span><span class="ar">جهاز كمبيوتر أو تابلت أو موبايل مع إنترنت مستقر، وسماعة إن أمكن، وتطبيق Zoom أو Google Meet.</span></p></details>
+   <details><summary><span class="en">How long is each class?</span><span class="ar">ما مدة الحصة الواحدة؟</span></summary><p><span class="en">Classes are 30, 45 or 60 minutes depending on your plan. Kids' classes are usually 30 minutes to keep them focused.</span><span class="ar">مدة الحصة ٣٠ أو ٤٥ أو ٦٠ دقيقة حسب الباقة، وحصص الأطفال غالبًا ٣٠ دقيقة للحفاظ على تركيزهم.</span></p></details>
+   <details><summary><span class="en">Can I choose my class times?</span><span class="ar">هل يمكنني اختيار مواعيد الحصص؟</span></summary><p><span class="en">Yes. We schedule classes in your local time zone, and you can reschedule with at least 24 hours' notice.</span><span class="ar">نعم، نحدد الحصص حسب توقيت بلدك، ويمكنك تغيير الموعد بإشعار قبل ٢٤ ساعة على الأقل.</span></p></details>
+   <details><summary><span class="en">Do you give certificates?</span><span class="ar">هل تمنحون شهادات؟</span></summary><p><span class="en">Yes. Students receive a completion certificate when they finish a program level.</span><span class="ar">نعم، يحصل الطالب على شهادة إتمام عند إنهاء مستوى البرنامج.</span></p></details>
+   <details><summary><span class="en">Can more than one family member join?</span><span class="ar">هل يمكن أن يشترك أكثر من فرد من الأسرة؟</span></summary><p><span class="en">Of course — and families get a 15–20% discount. Each member has their own classes and plan; contact us to arrange a schedule for everyone.</span><span class="ar">بالتأكيد، وللأسر خصم من ١٥ إلى ٢٠٪. لكل فرد حصصه وخطته الخاصة — تواصل معنا لترتيب جدول للأسرة كلها.</span></p></details>
   </div>
- </div>
-</section>
-
-<section class="band final" id="contact">
- <div class="wrap grid">
-  <div data-reveal>
-   <h2 class="heading-2"><span class="en">Book your free trial class.</span><span class="ar">احجز حصتك التجريبية المجانية.</span></h2>
-   <p class="lead title-2"><span class="en">Tell us a little about the student and we'll arrange a time that works for you.</span><span class="ar">أخبرنا قليلًا عن الطالب، وسنرتب موعدًا يناسبك.</span></p>
-   <div class="cta-row">
-    <a class="btn primary big button-md" data-wa href="https://wa.me/201044263925?text=Hello%2C%20I%27d%20like%20to%20book%20a%20free%20trial%20class%20at%20Al%20Kalim%20Altayyeb%20Academy."><svg class="ico" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg><span class="en">Book a free trial on WhatsApp</span><span class="ar">احجز حصة مجانية على واتساب</span></a>
-   </div>
-   <p style="margin-top:var(--s5)"><a class="mail body-6" href="mailto:alkalimaltayyeb@gmail.com"><svg class="ico" aria-hidden="true"><use href="#i-envelope-simple"/></svg><b>alkalimaltayyeb@gmail.com</b></a></p>
-  </div>
-  <form id="form" novalidate data-reveal>
-   <h3 class="heading-6"><span class="en">Or send your details</span><span class="ar">أو أرسل بياناتك</span></h3>
-   <div class="field" id="fd-name"><label class="title-4" for="f-name"><span class="en">Full name</span><span class="ar">الاسم</span> <em>*</em></label><input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name"><span class="err caption-1" id="e-name"><span class="en">Please enter your name.</span><span class="ar">من فضلك اكتب اسمك.</span></span></div>
-   <div class="field" id="fd-email"><label class="title-4" for="f-email"><span class="en">Email</span><span class="ar">البريد الإلكتروني</span></label><input id="f-email" name="email" type="email" autocomplete="email" dir="ltr" aria-describedby="e-email"><span class="err caption-1" id="e-email"><span class="en">This email doesn't look right. Check it and try again.</span><span class="ar">البريد الإلكتروني غير صحيح. راجعه وحاول مرة أخرى.</span></span></div>
-   <div class="field"><label class="title-4" for="f-phone"><span class="en">WhatsApp number</span><span class="ar">رقم الواتساب</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" dir="ltr"></div>
-   <div class="field"><label class="title-4" for="f-course"><span class="en">Program</span><span class="ar">البرنامج</span></label>
-    <select id="f-course" name="course"><option value="light" data-en="The Light Journey (Noor Al Bayan and Quran)" data-ar="رحلة النور (نور البيان والقرآن)">The Light Journey (Noor Al Bayan and Quran)</option><option value="hifz" data-en="The Hifz Journey (Quran memorization)" data-ar="رحلة الحفظ (حفظ القرآن الكريم)">The Hifz Journey (Quran memorization)</option><option value="tajweed" data-en="Quran Excellence (Advanced Tajweed)" data-ar="إتقان القرآن (التجويد المتقدم)">Quran Excellence (Advanced Tajweed)</option><option value="arabic" data-en="The Arabic Speaker (Arabic conversation)" data-ar="المتحدث بالعربية (المحادثة بالعربية)">The Arabic Speaker (Arabic conversation)</option><option value="islamic" data-en="Islamic Studies" data-ar="الدراسات الإسلامية">Islamic Studies</option><option value="unsure" data-en="Not sure yet" data-ar="لم أحدد بعد">Not sure yet</option></select></div>
-   <div class="field full"><label class="title-4" for="f-msg"><span class="en">Student age, level and preferred times</span><span class="ar">عمر الطالب ومستواه والمواعيد المناسبة</span></label><textarea id="f-msg" name="message"></textarea></div>
-   <button class="btn navy big button-md" type="submit"><span class="en">Continue to WhatsApp</span><span class="ar">متابعة إلى واتساب</span></button>
-   <div class="ok" id="ok" role="status">
-    <p class="body-3"><span class="en">Your message is ready. Send it to us on WhatsApp and we'll reply to arrange your free trial.</span><span class="ar">رسالتك جاهزة. أرسلها لنا على واتساب وسنرد عليك لترتيب الحصة المجانية.</span></p>
-    <a class="btn primary button-md" id="sendWa" href="https://wa.me/201044263925?text=Hello%2C%20I%27d%20like%20to%20book%20a%20free%20trial%20class%20at%20Al%20Kalim%20Altayyeb%20Academy."><svg class="ico" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg><span class="en">Send on WhatsApp</span><span class="ar">إرسال عبر واتساب</span></a>
-   </div>
-  </form>
  </div>
 </section>
 </main>
 
-<footer>
- <div class="wrap">
-  <a class="brand" href="#top"><svg viewBox="130 130 1540 1450" aria-hidden="true"><use href="#logo"/></svg><span class="title-3"><span class="en">Al Kalim Altayyeb Academy</span><span class="ar">أكاديمية الكَلِم الطيّب</span></span></a>
-  <nav aria-label="Footer" class="body-6">
-   <a href="privacy.html"><span class="en">Privacy policy</span><span class="ar">سياسة الخصوصية</span></a>
-   <a data-wa href="https://wa.me/201044263925?text=Hello%2C%20I%27d%20like%20to%20book%20a%20free%20trial%20class%20at%20Al%20Kalim%20Altayyeb%20Academy.">WhatsApp: <bdi>+20 104 426 3925</bdi></a>
-   <a href="mailto:alkalimaltayyeb@gmail.com"><bdi>alkalimaltayyeb@gmail.com</bdi></a>
+<!-- FOOTER / CONTACT -->
+<footer id="contact">
+ <div class="frieze" aria-hidden="true"></div>
+ <div class="wrap band contact">
+  <div class="intro">
+   <span class="kicker" style="color:#8CC9C2"><span class="en">Get in touch</span><span class="ar">تواصل معنا</span></span>
+   <h2><span class="en">Book your free trial class today.</span><span class="ar">احجز حصتك التجريبية المجانية اليوم.</span></h2>
+   <p><span class="en">Tell us a little about the student and we'll get back to you to arrange a time.</span><span class="ar">أخبرنا قليلًا عن الطالب، وسنتواصل معك لتحديد الموعد.</span></p>
+   <div class="channels">
+    <a class="channel" href="https://wa.me/201044263925"><svg aria-hidden="true" style="fill:#5BD58A"><use href="#wa"/></svg><span><small><span class="en">WhatsApp</span><span class="ar">واتساب</span></small><b>+20 104 426 3925</b></span></a>
+    <a class="channel" href="mailto:alkalimaltayyeb@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="#8CC9C2" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span><small><span class="en">Email</span><span class="ar">البريد الإلكتروني</span></small><b>alkalimaltayyeb@gmail.com</b></span></a>
+   </div>
+  </div>
+  <form id="form" novalidate>
+   <label><span><span class="en">Full name</span><span class="ar">الاسم</span></span><input id="f-name" name="name" required autocomplete="name"></label>
+   <label><span><span class="en">Email</span><span class="ar">البريد الإلكتروني</span></span><input id="f-email" name="email" type="email" autocomplete="email" dir="ltr"></label>
+   <label><span><span class="en">WhatsApp number</span><span class="ar">رقم الواتساب</span></span><input id="f-phone" name="phone" type="tel" autocomplete="tel" dir="ltr" placeholder="+44 7..."></label>
+   <label><span><span class="en">Course</span><span class="ar">الدورة</span></span>
+    <select id="f-course" name="course">
+     <option value="light" data-en="The Light Journey (Noor Al-Bayan &amp; Quran)" data-ar="رحلة النور (نور البيان والقرآن)">The Light Journey (Noor Al-Bayan &amp; Quran)</option>
+     <option value="hifz" data-en="The Hifz Journey (Memorization)" data-ar="رحلة الحفظ">The Hifz Journey (Memorization)</option>
+     <option value="tajweed" data-en="Quran Excellence (Advanced Tajweed)" data-ar="إتقان القرآن (تجويد متقدم)">Quran Excellence (Advanced Tajweed)</option>
+     <option value="arabic" data-en="The Arabic Speaker (Conversation)" data-ar="المتحدث بالعربية (محادثة)">The Arabic Speaker (Conversation)</option>
+     <option value="islamic" data-en="Islamic Studies" data-ar="الدراسات الإسلامية">Islamic Studies</option>
+     <option value="kids" data-en="Kids Program" data-ar="برنامج الأطفال">Kids Program</option>
+    </select></label>
+   <label class="full"><span><span class="en">Message (student age, level, preferred times)</span><span class="ar">رسالتك (عمر الطالب، مستواه، المواعيد المناسبة)</span></span><textarea id="f-msg" name="message"></textarea></label>
+   <button class="btn light" type="submit" style="background:var(--navy);color:var(--cream)"><span class="en">Request my free trial</span><span class="ar">أرسل طلب الحصة المجانية</span></button>
+   <div class="sent" id="sent" role="status">
+    <b><span class="en">Thank you! One last step:</span><span class="ar">شكرًا لك! خطوة أخيرة:</span></b>
+    <span class="en">tap below to send your request to us on WhatsApp.</span><span class="ar">اضغط بالأسفل لإرسال طلبك إلينا على واتساب.</span><br>
+    <a class="btn wa" id="sendWa" href="https://wa.me/201044263925"><svg aria-hidden="true"><use href="#wa"/></svg><span class="en">Send on WhatsApp</span><span class="ar">إرسال عبر واتساب</span></a>
+   </div>
+  </form>
+ </div>
+ <div class="wrap foot">
+  <a class="brand" href="#top"><svg viewBox="130 130 1540 1450" aria-hidden="true"><use href="#logo"/></svg><span><span class="en">Al Kalim Altayyeb Academy</span><span class="ar">أكاديمية الكَلِم الطيّب</span><small><span class="en">Quran · Tajweed · Arabic · Islamic Studies</span><span class="ar">قرآن · تجويد · لغة عربية · دراسات إسلامية</span></small></span></a>
+  <nav class="social" aria-label="Social media">
+   <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8V6.5c0-.8.2-1.3 1.4-1.3H17V2.2C16.7 2.1 15.7 2 14.6 2 12.2 2 10.6 3.4 10.6 6v2H8v3.3h2.6V22H14V11.3h2.7l.4-3.3z"/></svg></a>
+   <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C4.3 2.2 2.2 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.1 3.6 2.2 5.7 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.1 5.7-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.1-3.6-2.2-5.7-5.8-5.8C15 2 14.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1 2.7.1 4 1.4 4.1 4.1.1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.7-1.4 4-4.1 4.1-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.7-.1-4-1.4-4.1-4.1-.1-1-.1-1.3-.1-4s0-3 .1-4C3.9 5.3 5.3 4 8 3.9c1-.1 1.3-.1 4-.1z"/></svg></a>
+   <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15V9l5.8 3z"/></svg></a>
+   <a href="#" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21.9 4.3l-3.2 15.2c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.2l-4.8-1.5c-1-.3-1.1-1 .2-1.5l18.9-7.3c.9-.3 1.6.2 1.4 1.4z"/></svg></a>
+   <a href="https://wa.me/201044263925" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
   </nav>
-  <p class="caption-5" style="width:100%"><span class="en">© <span class="yr">2026</span> Al Kalim Altayyeb Academy</span><span class="ar">© <span class="yr">2026</span> أكاديمية الكَلِم الطيّب</span></p>
+  <p class="copy"><span class="en">© 2026 Al Kalim Altayyeb Academy. All rights reserved.</span><span class="ar">© ٢٠٢٦ أكاديمية الكَلِم الطيّب. جميع الحقوق محفوظة.</span></p>
  </div>
 </footer>
-<a class="fab" data-wa href="https://wa.me/201044263925?text=Hello%2C%20I%27d%20like%20to%20book%20a%20free%20trial%20class%20at%20Al%20Kalim%20Altayyeb%20Academy." aria-label="WhatsApp"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp-logo"/></svg></a>
+
+<a class="fab" href="https://wa.me/201044263925" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
 
 <script>
 {
  const root = document.documentElement;
- const WA = 'https://wa.me/201044263925?text=';
- const MSG = { en: "Hello, I'd like to book a free trial class at Al Kalim Altayyeb Academy.", ar: "السلام عليكم، أريد حجز حصة تجريبية مجانية في أكاديمية الكَلِم الطيّب." };
- const nav = document.getElementById('nav');
+ const nav = document.querySelector('.nav');
  const burger = document.getElementById('burger');
- const panel = document.getElementById('panel');
- const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
  const setLang = (l) => {
   root.lang = l; root.dir = l === 'ar' ? 'rtl' : 'ltr';
   document.querySelectorAll('option[data-en]').forEach(o => { o.textContent = o.dataset[l]; });
-  document.querySelectorAll('[data-wa]').forEach(a => { a.href = WA + encodeURIComponent(MSG[l]); });
   try { localStorage.setItem('akt-lang', l); } catch (e) {}
  };
  let saved = null;
  try { saved = localStorage.getItem('akt-lang'); } catch (e) {}
- setLang(saved === 'ar' ? 'ar' : 'en');
+ if (saved === 'ar' || saved === 'en') setLang(saved);
  document.getElementById('langBtn').addEventListener('click', () => setLang(root.lang === 'ar' ? 'en' : 'ar'));
-
- const setMenu = (open) => {
-  nav.classList.toggle('open', open);
-  burger.setAttribute('aria-expanded', open);
-  burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-  document.body.style.overflow = open ? 'hidden' : '';
-  panel.querySelectorAll('a').forEach((a, i) => { a.style.transitionDelay = open ? Math.min(i * 60, 400) + 'ms' : '0ms'; });
- };
- burger.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
- panel.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
- document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
-
+ burger.addEventListener('click', () => { const o = nav.classList.toggle('open'); burger.setAttribute('aria-expanded', o); });
+ document.querySelectorAll('.links a').forEach(a => a.addEventListener('click', () => { nav.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); }));
+ let prog = 'light';
  const tabs = [...document.querySelectorAll('.ptabs [role=tab]')];
- const pick = (tb) => tabs.forEach(x => { const on = x === tb; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on; });
- tabs.forEach((tb, i) => {
-  tb.addEventListener('click', () => pick(tb));
-  tb.addEventListener('keydown', e => {
-   const d = (e.key === 'ArrowRight') ? 1 : (e.key === 'ArrowLeft') ? -1 : 0;
-   if (!d) return; const dir = root.dir === 'rtl' ? -d : d;
-   const n = tabs[(i + dir + tabs.length) % tabs.length]; pick(n); n.focus();
-  });
- });
- document.querySelectorAll('[data-goto]').forEach(a => a.addEventListener('click', () => { const tb = document.getElementById('tab-' + a.dataset.goto); if (tb) pick(tb); }));
-
- const io = 'IntersectionObserver' in window;
- const rv = document.querySelectorAll('[data-reveal]');
- if (!io || reduce) rv.forEach(el => el.classList.add('in'));
- else {
-  const ro = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); ro.unobserve(en.target); } }), { rootMargin: '0px 0px -10% 0px' });
-  rv.forEach(el => ro.observe(el));
- }
-
- if (io && !reduce) {
-  const words = [];
-  document.querySelectorAll('.rv > span').forEach(sp => {
-   const parts = sp.textContent.split(/(\s+)/);
-   sp.textContent = '';
-   parts.forEach(p => { if (/^\s+$/.test(p) || !p) { sp.appendChild(document.createTextNode(p)); return; } const w = document.createElement('span'); w.className = 'w'; w.textContent = p; sp.appendChild(w); words.push(w); });
-  });
-  const wo = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('on'); wo.unobserve(en.target); } }), { rootMargin: '0px 0px -38% 0px' });
-  words.forEach(w => wo.observe(w));
- }
-
- if (io) {
-  const navLinks = [...document.querySelectorAll('.links a')];
-  const so = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) navLinks.forEach(a => a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
-  ['about', 'programs', 'how', 'pricing', 'faq'].forEach(id => { const s = document.getElementById(id); if (s) so.observe(s); });
- }
-
+ tabs.forEach(tb => tb.addEventListener('click', () => {
+  prog = tb.dataset.prog;
+  tabs.forEach(x => { const on = x === tb; x.setAttribute('aria-selected', on); document.getElementById(x.getAttribute('aria-controls')).hidden = !on; });
+ }));
+ document.getElementById('pBook').addEventListener('click', () => { document.getElementById('f-course').value = prog; });
  const form = document.getElementById('form');
- const v = id => document.getElementById(id).value.trim();
  form.addEventListener('submit', (e) => {
   e.preventDefault();
-  const fn = document.getElementById('fd-name'), fe = document.getElementById('fd-email');
-  const nameOk = !!v('f-name'), em = v('f-email'), emailOk = !em || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em);
-  fn.classList.toggle('bad', !nameOk); fe.classList.toggle('bad', !emailOk);
-  document.getElementById('f-name').setAttribute('aria-invalid', !nameOk);
-  document.getElementById('f-email').setAttribute('aria-invalid', !emailOk);
-  if (!nameOk) { document.getElementById('f-name').focus(); return; }
-  if (!emailOk) { document.getElementById('f-email').focus(); return; }
-  const sel = document.getElementById('f-course').selectedOptions[0];
+  const name = document.getElementById('f-name');
+  if (!name.value.trim()) { name.focus(); name.style.borderColor = '#C0392B'; return; }
+  name.style.borderColor = '';
+  const v = id => document.getElementById(id).value.trim();
   const lines = [
-   MSG.en,
+   'Free trial request — Al Kalim Altayyeb Academy',
    'Name: ' + v('f-name'),
-   em && ('Email: ' + em),
+   v('f-email') && ('Email: ' + v('f-email')),
    v('f-phone') && ('WhatsApp: ' + v('f-phone')),
-   'Program: ' + sel.dataset.en,
-   v('f-msg') && ('Details: ' + v('f-msg'))
+   'Course: ' + document.getElementById('f-course').selectedOptions[0].dataset.en,
+   v('f-msg') && ('Message: ' + v('f-msg'))
   ].filter(Boolean);
-  document.getElementById('sendWa').href = WA + encodeURIComponent(lines.join('\n'));
-  const ok = document.getElementById('ok'); ok.classList.add('show'); ok.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' });
+  document.getElementById('sendWa').href = 'https://wa.me/201044263925?text=' + encodeURIComponent(lines.join('\n'));
+  const s = document.getElementById('sent'); s.classList.add('show'); s.scrollIntoView({ block: 'nearest' });
  });
- ['f-name', 'f-email'].forEach(id => document.getElementById(id).addEventListener('input', () => document.getElementById('fd-' + id.slice(2)).classList.remove('bad')));
- document.querySelectorAll('.yr').forEach(y => { y.textContent = new Date().getFullYear(); });
 }
 </script>
 </body>
