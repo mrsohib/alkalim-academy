@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mrsohib.github.io/alkalim-academy/sitemap.xml
