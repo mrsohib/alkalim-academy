@@ -135,6 +135,7 @@ def head(src, lang, prefix):
         "<title>%s</title>" % e(m["title"]),
         '<meta name="description" content="%s">' % e(m["description"]),
         '<meta name="robots" content="index,follow,max-image-preview:large">',
+        '<meta name="google-site-verification" content="Y7rbpSiADnckawcOcLGCCWLr0tKd6bc39OGUkcadUI4">',
         '<link rel="canonical" href="%s">' % m["url"],
         '<link rel="alternate" hreflang="en" href="%s">' % META["en"]["url"],
         '<link rel="alternate" hreflang="ar" href="%s">' % META["ar"]["url"],
