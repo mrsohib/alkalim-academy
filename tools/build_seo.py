@@ -19,6 +19,7 @@ from datetime import date
 
 BASE = "https://mrsohib.github.io/alkalim-academy/"
 WA = "201044263925"
+INDEXNOW_KEY = "af237d523393d35a98561014df8899cd"  # key file af237d523393d35a98561014df8899cd.txt is published at the site root for IndexNow (Bing, Yandex)
 EMAIL = "alkalimaltayyeb@gmail.com"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -350,8 +351,11 @@ def main():
                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
                'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(urls) + "\n</urlset>\n")
     open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(sitemap)
+    all_urls = re.findall(r"<loc>(.*?)</loc>", sitemap)
+    open(os.path.join(ROOT, "sitemap.txt"), "w", encoding="utf-8").write("\n".join(all_urls) + "\n")
+    open(os.path.join(ROOT, INDEXNOW_KEY + ".txt"), "w", encoding="utf-8").write(INDEXNOW_KEY)
     open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8").write(
-        "User-agent: *\nAllow: /\n\nSitemap: %ssitemap.xml\n" % BASE)
+        "User-agent: *\nAllow: /\n\nSitemap: %ssitemap.xml\nSitemap: %ssitemap.txt\n" % (BASE, BASE))
     print("built index.html, ar/index.html, %d program pages, sitemap.xml, robots.txt" % (2 * len(PAGES)))
 
 
