@@ -28,7 +28,7 @@ META = {
         "url": BASE,
         "title": "Online Quran Classes for Kids & Adults | Al Kalim Altayyeb Academy",
         "description": "Live one-to-one online Quran, Tajweed, Arabic and Islamic Studies "
-                       "classes for kids and adults who don't speak Arabic, explained in English "
+                       "classes for kids and adults in the UK, the US and worldwide, explained in English "
                        "at times that suit your time zone. Book a free trial class on WhatsApp.",
         "og_title": "Al Kalim Altayyeb Academy | Online Quran & Arabic Classes",
         "og_description": "Live one-to-one Quran, Tajweed, Arabic and Islamic Studies classes "
@@ -41,8 +41,8 @@ META = {
         "url": BASE + "ar/",
         "title": "تعليم القرآن الكريم أونلاين للأطفال والكبار | أكاديمية الكلم الطيب",
         "description": "حصص مباشرة فردية أونلاين في القرآن الكريم والتجويد واللغة العربية "
-                       "والدراسات الإسلامية لغير الناطقين بالعربية، للأطفال والكبار، بمواعيد "
-                       "تناسب توقيت بلدك. احجز حصة تجريبية مجانية عبر واتساب.",
+                       "والدراسات الإسلامية لغير الناطقين بالعربية، للأطفال والكبار في بريطانيا وأمريكا "
+                       "وكل العالم، بمواعيد تناسب توقيت بلدك. احجز حصة تجريبية مجانية عبر واتساب.",
         "og_title": "أكاديمية الكلم الطيب | تعليم القرآن والعربية أونلاين",
         "og_description": "حصص قرآن وتجويد ولغة عربية ودراسات إسلامية مباشرة وفردية للأطفال "
                           "والكبار. احجز حصتك التجريبية المجانية عبر واتساب.",
@@ -110,7 +110,7 @@ def org_node(m):
            "url": BASE, "logo": BASE + "favicon.svg", "image": BASE + "og.png",
            "email": EMAIL, "telephone": "+" + WA,
            "description": m["description"],
-           "areaServed": "Worldwide",
+           "areaServed": [{"@type": "Country", "name": "United Kingdom"}, {"@type": "Country", "name": "United States"}, "Worldwide"],
            "knowsLanguage": ["en", "ar"],
            "contactPoint": {"@type": "ContactPoint", "contactType": "admissions",
                             "telephone": "+" + WA, "email": EMAIL,
